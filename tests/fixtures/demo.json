@@ -1,0 +1,3086 @@
+{
+ "finished": 1798000000,
+ "items": [
+  {
+   "id": "system:pacman",
+   "source": "system",
+   "name": "CachyOS system",
+   "path": null,
+   "installed": "1352 packages",
+   "candidates": [
+    {
+     "version": "116 updates",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "116 updates",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "System",
+   "risk": "Careful",
+   "advice": "Update",
+   "reasons": [
+    "Core parts change (linux-cachyos, mesa, systemd). Restart once this app says it is done."
+   ],
+   "undo": "A snapshot is taken first, and this app checks that it was. To go back, pick it in the start menu when the computer boots. Your home folder is not part of snapshots.",
+   "actions": [
+    "Update"
+   ],
+   "in_use": [],
+   "details": [
+    "firefox 162.0.1-2 -> 162.0.1-3",
+    "vlc 3.0.24-7.1 -> 3.0.24-8",
+    "telegram-desktop 7.5.3-1.1 -> 7.5.3-2",
+    "kitty 0.51.1-1.1 -> 0.51.1-2",
+    "linux-cachyos 7.3.10-1 -> 7.4.0-1",
+    "linux-cachyos-headers 7.3.10-1 -> 7.4.0-1",
+    "linux-cachyos-lts 6.18.69-1 -> 6.18.69-2",
+    "linux-cachyos-lts-headers 6.18.69-1 -> 6.18.69-2",
+    "mesa 3:26.3.2-3 -> 3:26.3.3-1",
+    "systemd 262.3-1 -> 262.3-2",
+    "systemd-libs 262.3-1 -> 262.3-2",
+    "glibc 2.44+r95+ga19add984c22-2 -> 2.44+r95+ga19add984c22-3",
+    "aardvark-dns 2.1.0-3.1 -> 2.1.0-4",
+    "acl 2.4.0-1.1 -> 2.4.0-2",
+    "adw-gtk-theme 6.5-1 -> 6.5-2",
+    "alsa-lib 1.2.16.1-1.1 -> 1.2.16.1-2",
+    "aom 3.15.3-1.1 -> 3.15.3-2",
+    "attr 2.6.0-1.1 -> 2.6.0-2",
+    "baloo-widgets 26.12.0-1.1 -> 26.12.0-2",
+    "base-devel 1-2 -> 1-3",
+    "boost-libs 1.92.0-2.1 -> 1.92.0-3",
+    "cachyos-hello 0.28.2-1 -> 0.28.2-2",
+    "chatgpt-bin 26.1215.61830-1 -> 26.1215.61830-2",
+    "confuse 3.4-1.1 -> 3.4-2",
+    "criu 4.3.1-2 -> 4.3.1-3",
+    "diffutils 3.12-2 -> 3.12-3",
+    "dkms 3.5.1-1 -> 3.5.1-2",
+    "duktape 2.7.0-7.1 -> 2.7.0-8",
+    "fluidsynth 2.6.4-1.1 -> 2.6.4-2",
+    "fontconfig 2:2.18.4-1.1 -> 2:2.18.4-2",
+    "gdbm 1.26-2.1 -> 1.26-3",
+    "glibmm 2.66.10-1.1 -> 2.66.10-2",
+    "gnulib-l10n 20241231-1 -> 20241231-2",
+    "graphite 1:1.3.15-1 -> 1:1.3.15-2",
+    "gstreamer 1.28.10-2 -> 1.28.10-3",
+    "guile 3.0.12-1.1 -> 3.0.12-2",
+    "hwdetect 2026.10.01.1149-1 -> 2026.10.01.1149-2",
+    "i2c-tools 4.4-4.2 -> 4.4-5",
+    "imlib2 1.13.0-2.1 -> 1.13.0-3",
+    "json-c 0.19-1.1 -> 0.19-2",
+    "kbd 2.10.0-1.1 -> 2.10.0-2",
+    "kdnssd 6.33.0-1.1 -> 6.33.0-2",
+    "kdsoap 2.3.0-1 -> 2.3.0-2",
+    "kparts 6.33.0-1.1 -> 6.33.0-2",
+    "kservice 6.33.0-1.1 -> 6.33.0-2",
+    "kwindowsystem 6.33.0-1.1 -> 6.33.0-2",
+    "l-smash 2.14.5-4.1 -> 2.14.5-5",
+    "leancrypto 1.9.1-1.1 -> 1.9.1-2",
+    "libblockdev-nvme 3.6.0-1.1 -> 3.6.0-2",
+    "libblockdev-part 3.6.0-1.1 -> 3.6.0-2",
+    "libbpf 1.8.0-1.1 -> 1.8.0-2",
+    "libclc 23.1.7-4 -> 23.1.7-5",
+    "libdbusmenu-glib 18.10.20180917-2 -> 18.10.20180917-3",
+    "libdc1394 2.2.7-2.1 -> 2.2.7-3",
+    "libdvdread 7.1.1-1.1 -> 7.1.1-2",
+    "libebml 1.4.7-1.1 -> 1.4.7-2",
+    "libmalcontent 0.14.0-4 -> 0.14.0-5",
+    "libmanette 0.2.13-2.1 -> 0.2.13-3",
+    "libmicrodns 0.2.0-2.1 -> 0.2.0-3",
+    "libmng 2.0.3-4.1 -> 2.0.3-5",
+    "libnet 2:1.3-2.1 -> 2:1.3-3",
+    "libnewt 0.52.25-2.1 -> 0.52.25-3",
+    "libogg 1.3.6-1.1 -> 1.3.6-2",
+    "librist 0.2.21-1.1 -> 0.2.21-2",
+    "libshout 1:2.4.6-6.1 -> 1:2.4.6-7",
+    "libteam 1.32-3.1 -> 1.32-4",
+    "libunibreak 7.0-1.2 -> 7.0-2",
+    "libusb 1.0.30-1.1 -> 1.0.30-2",
+    "libva 2.24.1-1.1 -> 2.24.1-2",
+    "libwacom 2.20.1-1 -> 2.20.1-2",
+    "libwbclient 2:4.25.4-1.1 -> 2:4.25.4-2",
+    "libxcomposite 0.4.7-1.1 -> 0.4.7-2",
+    "libxdmcp 1.1.5-2.1 -> 1.1.5-3",
+    "libxfixes 6.0.2-1.1 -> 6.0.2-2",
+    "libxinerama 1.1.6-1.1 -> 1.1.6-2",
+    "libxkbcommon-x11 1.13.3-1.1 -> 1.13.3-2",
+    "linux-firmware-ti 1:20261124-1 -> 1:20261124-2",
+    "logrotate 3.22.0-1.1 -> 3.22.0-2",
+    "lua51 5.1.5-13.1 -> 5.1.5-14",
+    "lua51-lpeg 1.1.0-5 -> 1.1.0-6",
+    "mailcap 2.1.54-3 -> 2.1.54-4",
+    "msgpack-c 7.0.2-1.1 -> 7.0.2-2",
+    "mtdev 1.1.7-1.1 -> 1.1.7-2",
+    "ncurses 6.6-2.1 -> 6.6-3",
+    "neon 0.37.1-2.1 -> 0.37.1-3",
+    "networkmanager 1.58.1-3 -> 1.58.1-4",
+    "nftables 1:1.1.7-3.1 -> 1:1.1.7-4",
+    "noto-fonts 1:2026.12.01-1 -> 1:2026.12.01-2",
+    "npm 12.2.3-1 -> 12.2.3-2",
+    "onetbb 2023.2.0-1.1 -> 2023.2.0-2",
+    "openjpeg2 2.5.4-1.1 -> 2.5.4-2",
+    "os-prober 1.85-1.1 -> 1.85-2",
+    "pacman-contrib 1.13.1-1.2 -> 1.13.1-2",
+    "passt 2026_12_04.a39d958-1.1 -> 2026_12_04.a39d958-2",
+    "perl-try-tiny 0.32-4 -> 0.32-5",
+    "pipewire-audio 1:1.6.12-1 -> 1:1.6.12-2",
+    "poppler-glib 26.12.0-1.1 -> 26.12.0-2",
+    "procps-ng 4.0.8-1.1 -> 4.0.8-2",
+    "qt6-multimedia-ffmpeg 6.12.1-1.1 -> 6.12.1-2",
+    "rpcbind 1.3.1-3.1 -> 1.3.1-4",
+    "sdl3 3.4.22-1.1 -> 3.4.22-2",
+    "snappy 1.3.1-1.1 -> 1.3.1-2",
+    "sndio 1.11.0-1.1 -> 1.11.0-2",
+    "source-highlight 3.1.9-19.1 -> 3.1.9-20",
+    "spirv-llvm-translator 23.1.4-1.1 -> 23.1.4-2",
+    "swash 1.5.1-1 -> 1.5.1-2",
+    "tevent 1:0.17.4-2.1 -> 1:0.17.4-3",
+    "texinfo 7.3-3.1 -> 7.3-4",
+    "vlc-plugin-fluidsynth 3.0.24-7.1 -> 3.0.24-8",
+    "vlc-plugin-freetype 3.0.24-7.1 -> 3.0.24-8",
+    "vlc-plugin-opus 3.0.24-7.1 -> 3.0.24-8",
+    "vlc-plugin-svg 3.0.24-7.1 -> 3.0.24-8",
+    "vulkan-swrast 3:26.3.2-3 -> 3:26.3.3-1",
+    "which 2.26-1.1 -> 2.26-2",
+    "wireplumber 0.5.21-1.1 -> 0.5.21-2",
+    "x264 3:0.165.r3222.b35605a-2.6 -> 3:0.165.r3222.b35605a-3",
+    "New: libdisplay-info3 0.3.0-1",
+    "New settings file: /etc/pacman.conf.pacnew"
+   ],
+   "notes_url": null,
+   "bytes": 1400000000,
+   "meta": {
+    "replaces": "libdisplay-info libdisplay-info3",
+    "list": "extra/firefox 162.0.1-3\nextra/vlc 3.0.24-8\nextra/telegram-desktop 7.5.3-2\nextra/kitty 0.51.1-2\nextra/linux-cachyos 7.4.0-1\nextra/linux-cachyos-headers 7.4.0-1\nextra/linux-cachyos-lts 6.18.69-2\nextra/linux-cachyos-lts-headers 6.18.69-2\nextra/mesa 3:26.3.3-1\nextra/systemd 262.3-2\nextra/systemd-libs 262.3-2\nextra/glibc 2.44+r95+ga19add984c22-3\nextra/aardvark-dns 2.1.0-4\nextra/acl 2.4.0-2\nextra/adw-gtk-theme 6.5-2\nextra/alsa-lib 1.2.16.1-2\nextra/aom 3.15.3-2\nextra/attr 2.6.0-2\nextra/baloo-widgets 26.12.0-2\nextra/base-devel 1-3\nextra/boost-libs 1.92.0-3\nextra/cachyos-hello 0.28.2-2\nextra/chatgpt-bin 26.1215.61830-2\nextra/confuse 3.4-2\nextra/criu 4.3.1-3\nextra/diffutils 3.12-3\nextra/dkms 3.5.1-2\nextra/duktape 2.7.0-8\nextra/fluidsynth 2.6.4-2\nextra/fontconfig 2:2.18.4-2\nextra/gdbm 1.26-3\nextra/glibmm 2.66.10-2\nextra/gnulib-l10n 20241231-2\nextra/graphite 1:1.3.15-2\nextra/gstreamer 1.28.10-3\nextra/guile 3.0.12-2\nextra/hwdetect 2026.10.01.1149-2\nextra/i2c-tools 4.4-5\nextra/imlib2 1.13.0-3\nextra/json-c 0.19-2\nextra/kbd 2.10.0-2\nextra/kdnssd 6.33.0-2\nextra/kdsoap 2.3.0-2\nextra/kparts 6.33.0-2\nextra/kservice 6.33.0-2\nextra/kwindowsystem 6.33.0-2\nextra/l-smash 2.14.5-5\nextra/leancrypto 1.9.1-2\nextra/libblockdev-nvme 3.6.0-2\nextra/libblockdev-part 3.6.0-2\nextra/libbpf 1.8.0-2\nextra/libclc 23.1.7-5\nextra/libdbusmenu-glib 18.10.20180917-3\nextra/libdc1394 2.2.7-3\nextra/libdvdread 7.1.1-2\nextra/libebml 1.4.7-2\nextra/libmalcontent 0.14.0-5\nextra/libmanette 0.2.13-3\nextra/libmicrodns 0.2.0-3\nextra/libmng 2.0.3-5\nextra/libnet 2:1.3-3\nextra/libnewt 0.52.25-3\nextra/libogg 1.3.6-2\nextra/librist 0.2.21-2\nextra/libshout 1:2.4.6-7\nextra/libteam 1.32-4\nextra/libunibreak 7.0-2\nextra/libusb 1.0.30-2\nextra/libva 2.24.1-2\nextra/libwacom 2.20.1-2\nextra/libwbclient 2:4.25.4-2\nextra/libxcomposite 0.4.7-2\nextra/libxdmcp 1.1.5-3\nextra/libxfixes 6.0.2-2\nextra/libxinerama 1.1.6-2\nextra/libxkbcommon-x11 1.13.3-2\nextra/linux-firmware-ti 1:20261124-2\nextra/logrotate 3.22.0-2\nextra/lua51 5.1.5-14\nextra/lua51-lpeg 1.1.0-6\nextra/mailcap 2.1.54-4\nextra/msgpack-c 7.0.2-2\nextra/mtdev 1.1.7-2\nextra/ncurses 6.6-3\nextra/neon 0.37.1-3\nextra/networkmanager 1.58.1-4\nextra/nftables 1:1.1.7-4\nextra/noto-fonts 1:2026.12.01-2\nextra/npm 12.2.3-2\nextra/onetbb 2023.2.0-2\nextra/openjpeg2 2.5.4-2\nextra/os-prober 1.85-2\nextra/pacman-contrib 1.13.1-2\nextra/passt 2026_12_04.a39d958-2\nextra/perl-try-tiny 0.32-5\nextra/pipewire-audio 1:1.6.12-2\nextra/poppler-glib 26.12.0-2\nextra/procps-ng 4.0.8-2\nextra/qt6-multimedia-ffmpeg 6.12.1-2\nextra/rpcbind 1.3.1-4\nextra/sdl3 3.4.22-2\nextra/snappy 1.3.1-2\nextra/sndio 1.11.0-2\nextra/source-highlight 3.1.9-20\nextra/spirv-llvm-translator 23.1.4-2\nextra/swash 1.5.1-2\nextra/tevent 1:0.17.4-3\nextra/texinfo 7.3-4\nextra/vlc-plugin-fluidsynth 3.0.24-8\nextra/vlc-plugin-freetype 3.0.24-8\nextra/vlc-plugin-opus 3.0.24-8\nextra/vlc-plugin-svg 3.0.24-8\nextra/vulkan-swrast 3:26.3.3-1\nextra/which 2.26-2\nextra/wireplumber 0.5.21-2\nextra/x264 3:0.165.r3222.b35605a-3"
+   }
+  },
+  {
+   "id": "npm:agent-browser",
+   "source": "npm",
+   "name": "agent-browser",
+   "path": null,
+   "installed": "0.41.1",
+   "candidates": [
+    {
+     "version": "0.45.1",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.45.1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "rustup:stable",
+   "source": "rustup",
+   "name": "Rust",
+   "path": null,
+   "installed": "1.98.1",
+   "candidates": [
+    {
+     "version": "1.100.1",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.100.1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [
+    "Projects that ask for a fixed Rust version keep using theirs."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "latest_only": "1",
+    "copy": "1"
+   }
+  },
+  {
+   "id": "uv:piper-tts",
+   "source": "uv",
+   "name": "piper-tts",
+   "path": null,
+   "installed": "1.8.0",
+   "candidates": [
+    {
+     "version": "1.9.1",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.9.1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:npm",
+   "source": "npm",
+   "name": "npm",
+   "path": null,
+   "installed": "12.1.0",
+   "candidates": [
+    {
+     "version": "12.2.3",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "12.2.3",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/dev.zed.Zed//stable",
+   "source": "flatpak",
+   "name": "Zed",
+   "path": null,
+   "installed": "0.217.3",
+   "candidates": [
+    {
+     "version": "0.219.4",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.219.4",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "new_commit": "0575a970ca4ecd3b3c73aae0e9980567db8825718e032d0a8b9ac64c31d32838"
+   }
+  },
+  {
+   "id": "flatpak:user/org.gimp.GIMP//stable",
+   "source": "flatpak",
+   "name": "GIMP",
+   "path": null,
+   "installed": "3.0.6",
+   "candidates": [
+    {
+     "version": "3.0.8",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "3.0.8",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "new_commit": "ea75f1005524eb1f4ae31f502584e884c5f69fdaf4ecc54c8dfe53272f35661e"
+   }
+  },
+  {
+   "id": "tool:omp",
+   "source": "tool",
+   "name": "OMP",
+   "path": null,
+   "installed": "19.5.2",
+   "candidates": [
+    {
+     "version": "19.7.0",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "19.7.0",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:can1357/oh-my-pi"
+   }
+  },
+  {
+   "id": "tool:uv",
+   "source": "tool",
+   "name": "uv (Python helper)",
+   "path": null,
+   "installed": "0.13.9",
+   "candidates": [
+    {
+     "version": "0.13.15",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.13.15",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:astral-sh/uv"
+   }
+  },
+  {
+   "id": "tool:jackett",
+   "source": "tool",
+   "name": "Jackett",
+   "path": null,
+   "installed": "0.25.180",
+   "candidates": [
+    {
+     "version": "0.25.221",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.25.221",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:Jackett/Jackett"
+   }
+  },
+  {
+   "id": "uv:docling-mcp",
+   "source": "uv",
+   "name": "docling-mcp",
+   "path": null,
+   "installed": "3.4.0",
+   "candidates": [
+    {
+     "version": "3.5.1",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "3.5.1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:@openai/codex",
+   "source": "npm",
+   "name": "Codex",
+   "path": null,
+   "installed": "0.177.0",
+   "candidates": [
+    {
+     "version": "0.178.2",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.178.2",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [
+    "It closes a security hole of your version, confirmed by GitHub: A project you open could run commands without asking."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "holes": "0.178.2\tGitHub\tA project you open could run commands without asking"
+   }
+  },
+  {
+   "id": "tool:hermes",
+   "source": "tool",
+   "name": "Hermes",
+   "path": "/home/you/.local/bin/hermes",
+   "installed": "0.22.5",
+   "candidates": [
+    {
+     "version": "1.0.8",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.0.8",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": "https://github.com/example/hermes/releases",
+   "bytes": null,
+   "meta": {
+    "feed": "github:NousResearch/hermes-agent",
+    "latest_only": "1",
+    "copy": "1"
+   }
+  },
+  {
+   "id": "npm:hermes-web",
+   "source": "npm",
+   "name": "hermes-web",
+   "path": null,
+   "installed": "0.22.5",
+   "candidates": [
+    {
+     "version": "1.0.8",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.0.8",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:lazydocker-bin",
+   "source": "aur",
+   "name": "lazydocker-bin",
+   "path": null,
+   "installed": "0.25.0-1",
+   "candidates": [],
+   "target": {
+    "version": "0.25.2-1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Careful",
+   "advice": "YourCall",
+   "reasons": [
+    "Made by a volunteer, not checked by CachyOS. It comes from the same place as before, with the same install script. What changed in its build files is for the assistant to judge."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [
+    "lazydocker-bin 0.25.0-1"
+   ],
+   "notes_url": "https://aur.archlinux.org/pkgbase/lazydocker-bin",
+   "bytes": null,
+   "meta": {
+    "packages": "lazydocker-bin",
+    "routine": "1",
+    "repo": "/home/you/update-all/aur/lazydocker-bin.git",
+    "new_commit": "7ebe030",
+    "changed_files": "diff --git a/.SRCINFO b/.SRCINFO\nindex 4ba9f2a..7ebe030 100644\n--- a/.SRCINFO\n+++ b/.SRCINFO\n@@ -1,6 +1,6 @@\n pkgbase = lazydocker-bin\n \tpkgdesc = A simple terminal UI for docker and docker-compose, written in Go with the gocui library.\n-\tpkgver = 0.25.0\n+\tpkgver = 0.25.2\n \tpkgrel = 1\n \turl = https://github.com/jesseduffield/lazydocker\n \tarch = aarch64\n@@ -10,13 +10,13 @@ pkgbase = lazydocker-bin\n \tlicense = MIT\n \tprovides = lazydocker\n \tconflicts = lazydocker\n-\tsource_aarch64 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.0/lazydocker_0.25.0_Linux_arm64.tar.gz\n-\tsha256sums_aarch64 = 75bf3df5ee3bfd8f20a98c009d6f6787d009f03385d0d56b2a2aea26bdb7c287\n-\tsource_armv7h = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.0/lazydocker_0.25.0_Linux_armv7.tar.gz\n-\tsha256sums_armv7h = ba6d58fcbd8fe1e6d2e08a8ee83c005ce82e1a95ddf6bf475ce98a88ebfea6a9\n-\tsource_i686 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.0/lazydocker_0.25.0_Linux_x86.tar.gz\n-\tsha256sums_i686 = d0a3e52ecbfba60715217f606e94342b1c55dc78242b358f542ec3607a2328d7\n-\tsource_x86_64 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.0/lazydocker_0.25.0_Linux_x86_64.tar.gz\n-\tsha256sums_x86_64 = 9c17b1458b214af50168f5f5e981f1f9c4b34d13a22734b7318bf9a05132ff3d\n+\tsource_aarch64 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_arm64.tar.gz\n+\tsha256sums_aarch64 = 005c38b685aaa557e7d646d83a3dadb5024340eeed8c6a2e1949eee6f530de23\n+\tsource_armv7h = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_armv7.tar.gz\n+\tsha256sums_armv7h = 7a12a63fd39fdbb84b41db14824822f2ce38a549b744ddb5647587ec3aa4cf2e\n+\tsource_i686 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86.tar.gz\n+\tsha256sums_i686 = c64c3bd3adb8884c8c3181f42a6191e367e25437d0e540ce0b8aa745c3de1592\n+\tsource_x86_64 = https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz\n+\tsha256sums_x86_64 = 0d9dbfc26068b218e7ed84b104748cadc6e3cf733c0afd35465306fb39b9523c\n \n pkgname = lazydocker-bin\ndiff --git a/PKGBUILD b/PKGBUILD\nindex 6191fa9..28b5eca 100644\n--- a/PKGBUILD\n+++ b/PKGBUILD\n@@ -4,7 +4,7 @@\n \n pkgname=lazydocker-bin\n _pkgname=\"${pkgname%-bin}\"\n-pkgver=0.25.0\n+pkgver=0.25.2\n pkgrel=1\n pkgdesc='A simple terminal UI for docker and docker-compose, written in Go with the gocui library.'\n url=\"https://github.com/jesseduffield/${_pkgname}\"\n@@ -18,10 +18,10 @@ source_i686=(\"${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_Linux_x8\n source_armv7h=(\"${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_Linux_armv7.tar.gz\")\n source_aarch64=(\"${url}/releases/download/v${pkgver}/${_pkgname}_${pkgver}_Linux_arm64.tar.gz\")\n \n-sha256sums_aarch64=('75bf3df5ee3bfd8f20a98c009d6f6787d009f03385d0d56b2a2aea26bdb7c287')\n-sha256sums_armv7h=('ba6d58fcbd8fe1e6d2e08a8ee83c005ce82e1a95ddf6bf475ce98a88ebfea6a9')\n-sha256sums_i686=('d0a3e52ecbfba60715217f606e94342b1c55dc78242b358f542ec3607a2328d7')\n-sha256sums_x86_64=('9c17b1458b214af50168f5f5e981f1f9c4b34d13a22734b7318bf9a05132ff3d')\n+sha256sums_aarch64=('005c38b685aaa557e7d646d83a3dadb5024340eeed8c6a2e1949eee6f530de23')\n+sha256sums_armv7h=('7a12a63fd39fdbb84b41db14824822f2ce38a549b744ddb5647587ec3aa4cf2e')\n+sha256sums_i686=('c64c3bd3adb8884c8c3181f42a6191e367e25437d0e540ce0b8aa745c3de1592')\n+sha256sums_x86_64=('0d9dbfc26068b218e7ed84b104748cadc6e3cf733c0afd35465306fb39b9523c')\n \n package() {\n     install -Dm755 \"${srcdir}/${_pkgname}\" \"${pkgdir}/usr/bin/${_pkgname}\"\n"
+   }
+  },
+  {
+   "id": "aur:wps-office",
+   "source": "aur",
+   "name": "wps-office",
+   "path": null,
+   "installed": "11.1.0.11723-1",
+   "candidates": [],
+   "target": {
+    "version": "12.1.2.29183-1",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Decide",
+   "risk": "Careful",
+   "advice": "YourCall",
+   "reasons": [
+    "Made by a volunteer, not checked by CachyOS. Bad packages were found there in 2025 and 2026. The terminal shows the build file: stop if it changed in a way you do not expect.",
+    "It downloads from another place than before."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [
+    "wps-office 11.1.0.11723-1"
+   ],
+   "notes_url": "https://aur.archlinux.org/pkgbase/wps-office",
+   "bytes": null,
+   "meta": {
+    "packages": "wps-office",
+    "routine": "It downloads from another place than before.",
+    "changed_files": "diff --git a/.SRCINFO b/.SRCINFO\nindex 15bed92..b8f9b0d 100644\n--- a/.SRCINFO\n+++ b/.SRCINFO\n@@ -1,15 +1,13 @@\n pkgbase = wps-office\n \tpkgdesc = Kingsoft Office (WPS Office) - an office productivity suite\n-\tpkgver = 11.1.0.11723\n+\tpkgver = 12.1.2.29183\n \tpkgrel = 1\n-\turl = http://wps-community.org\n+\turl = https://www.wps.com/office/linux\n \tarch = x86_64\n \tlicense = LicenseRef-WPS-EULA\n \toptions = !emptydirs\n-\tsource = https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/11723/wps-office_11.1.0.11723.XA_amd64.deb\n-\tsource = fix-wps-python-parse.patch\n-\tsha1sums = 24132c03e1b53fe8983274c5165caa9128bdb1a6\n-\tsha1sums = f3713481edf04ffb08be8d24dce66554dd5a4f13\n+\tsource = wps-office-12.1.2.29183_amd64.deb::https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/wps-office.deb\n+\tsha1sums = f1ebc6ae0013e868324e289bbfd0a74ddddd0e73\n \n pkgname = wps-office\n \tinstall = wps-office.install\n@@ -21,14 +19,12 @@ pkgname = wps-office\n \tdepends = xdg-utils\n \tdepends = glu\n \tdepends = sdl2\n-\tdepends = libpulse\n \tdepends = hicolor-icon-theme\n \tdepends = libxss\n \tdepends = sqlite\n \tdepends = libtool\n \tdepends = libxslt\n \tdepends = libjpeg-turbo\n-\toptdepends = libtiff5: Provide libtiff.so.5 for wpspdf working\n \toptdepends = cups: for printing support\n \toptdepends = libjpeg-turbo: JPEG image codec support\n \toptdepends = pango: for complex (right-to-left) text support\n@@ -37,7 +33,6 @@ pkgname = wps-office\n \toptdepends = ttf-ms-fonts: Microsft Fonts recommended for wps-office\n \toptdepends = wps-office-fonts: FZ TTF fonts provided by wps community\n \toptdepends = wps-office-mime: Use mime files provided by Kingsoft\n-\toptdepends = wps-office-mui-zh-cn: zh_CN support for WPS Office\n \tconflicts = kingsoft-office\n \n pkgname = wps-office-mime\ndiff --git a/PKGBUILD b/PKGBUILD\nindex 61008fa..bc512b2 100644\n--- a/PKGBUILD\n+++ b/PKGBUILD\n@@ -7,25 +7,25 @@\n \n pkgbase=wps-office\n pkgname=('wps-office' 'wps-office-mime')\n-pkgver=11.1.0.11723\n+pkgver=12.1.2.29183\n #_pkgver=8372\n pkgrel=1\n #_pkgrel=1\n pkgdesc=\"Kingsoft Office (WPS Office) - an office productivity suite\"\n arch=('x86_64')\n license=('LicenseRef-WPS-EULA')\n-url=\"http://wps-community.org\"\n+url=\"https://www.wps.com/office/linux\"\n options=('!emptydirs')\n #[[ \"$CARCH\" = \"i686\" ]] && _archext=x86 || _archext=x86_64\n #source_i686=(\"http://kdl.cc.ksosoft.com/wps-community/download/${pkgver##*.}/wps-office_${pkgver}_i386.deb\"\n #            'add_no_kdialog_variable.patch')\n #source=(\"http://kdl.cc.ksosoft.com/wps-community/download/${pkgver##*.}/wps-office_${pkgver}_amd64.deb\"\n-source=(\"https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/${pkgver##*.}/wps-office_${pkgver}.XA_amd64.deb\"\n-        'fix-wps-python-parse.patch')\n+#source=(\"https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/${pkgver##*.}/wps-office_${pkgver}.XA_amd64.deb\"\n+source=(\"wps-office-${pkgver}_amd64.deb::https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/linux/wps-office.deb\")\n+#       'fix-wps-python-parse.patch')\n #sha1sums_i686=('60b1c9e33ee6fc1edcefe40dc9ec529d4a668825'\n #               'dd8b5283ee17a88a3eb0531976abccd6e5e08c48')\n-sha1sums=('24132c03e1b53fe8983274c5165caa9128bdb1a6'\n-          'f3713481edf04ffb08be8d24dce66554dd5a4f13')\n+sha1sums=('f1ebc6ae0013e868324e289bbfd0a74ddddd0e73')\n \n prepare() {\n     bsdtar -xpf data.tar.xz\n@@ -35,32 +35,30 @@ prepare() {\n #   sed -i 's|/office6/${gApp}  ${gOptExt}|/office6/${gApp} -style gtk+ ${gOptExt}|' wps\n #   sed -i 's|/office6/${gApp} ${gOptExt}|/office6/${gApp} -style gtk+ ${gOptExt}|' wpp et\n \n-    cd \"${srcdir}/usr/share/icons/hicolor\"\n+#   cd \"${srcdir}/usr/share/icons/hicolor\"\n \n-    for _file in ./*; do\n-        if [ -e ${_file}/mimetypes/wps-office2019-etmain.png ]; then\n-            mkdir -p ${_file}/apps\n-            cp -p ${_file}/mimetypes/wps-office2019* ${_file}/apps\n-        fi\n-    done\n+#   for _file in ./*; do\n+#       if [ -e ${_file}/mimetypes/wps-office2019-etmain.png ]; then\n+#           mkdir -p ${_file}/apps\n+#           cp -p ${_file}/mimetypes/wps-office2019* ${_file}/apps\n+#       fi\n+#   done\n \n-    cd \"${srcdir}\"\n-#   patch -Np1 -i \"${srcdir}/fix_desktop_exec.patch\"\n-    patch -Np1 -i \"${srcdir}/fix-wps-python-parse.patch\"\n+#   cd \"${srcdir}\"\n+##  patch -Np1 -i \"${srcdir}/fix_desktop_exec.patch\"\n+#   patch -Np1 -i \"${srcdir}/fix-wps-python-parse.patch\"\n }\n \n package_wps-office() {\n-    depends=('fontconfig' 'xorg-mkfontdir' 'libxrender' 'desktop-file-utils' 'shared-mime-info' 'xdg-utils' 'glu' 'sdl2' 'libpulse' 'hicolor-icon-theme' 'libxss' 'sqlite' 'libtool' 'libxslt' 'libjpeg-turbo')\n-    optdepends=('libtiff5: Provide libtiff.so.5 for wpspdf working'\n-                'cups: for printing support'\n+    depends=('fontconfig' 'xorg-mkfontdir' 'libxrender' 'desktop-file-utils' 'shared-mime-info' 'xdg-utils' 'glu' 'sdl2'  'hicolor-icon-theme' 'libxss' 'sqlite' 'libtool' 'libxslt' 'libjpeg-turbo')\n+    optdepends=('cups: for printing support'\n                 'libjpeg-turbo: JPEG image codec support'\n                 'pango: for complex (right-to-left) text support'\n                 'curl: An URL retrieval utility and library'\n                 'ttf-wps-fonts: Symbol fonts required by wps-office'\n                 'ttf-ms-fonts: Microsft Fonts recommended for wps-office'\n                 'wps-office-fonts: FZ TTF fonts provided by wps community'\n-                'wps-office-mime: Use mime files provided by Kingsoft'\n-                'wps-office-mui-zh-cn: zh_CN support for WPS Office')\n+                'wps-office-mime: Use mime files provided by Kingsoft')\n     install=${pkgname}.install\n     conflicts=('kingsoft-office')\n #   cd wps-office_${pkgver}_$_archext\n@@ -69,7 +67,7 @@ package_wps-office() {\n     install -d \"${pkgdir}/usr/lib\"\n     cp -r office6 \"${pkgdir}/usr/lib\"\n     # Fix for icu>=71.1\n-    rm ${pkgdir}/usr/lib/office6/libstdc++.so*\n+#   rm ${pkgdir}/usr/lib/office6/libstdc++.so*\n     # Use system libjpeg\n     rm ${pkgdir}/usr/lib/office6/libjpeg.so*\n #   chmod -x \"${pkgdir}/usr/lib/office6/wpsoffice\"\n"
+   }
+  },
+  {
+   "id": "npm:freehand-ai",
+   "source": "npm",
+   "name": "freehand-ai",
+   "path": null,
+   "installed": "0.1.5",
+   "candidates": [
+    {
+     "version": "0.2.0-rc.1",
+     "channel": "Rc",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "0.2.0-rc.1",
+    "channel": "Rc",
+    "published": 1796272000
+   },
+   "channel": "Rc",
+   "status": "Available",
+   "stage": "Decide",
+   "risk": "Careful",
+   "advice": "YourCall",
+   "reasons": [
+    "This is a test version (release candidate). The maker has not published a stable one yet."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:pi",
+   "source": "tool",
+   "name": "Pi",
+   "path": null,
+   "installed": "1.10.2",
+   "candidates": [
+    {
+     "version": "1.11.0",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.11.0",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Wait",
+   "reasons": [
+    "Version 1.11.0 is only 2 days old. Waiting 3 days lets others find problems first."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:earendil-works/pi",
+    "latest_only": "1",
+    "copy": "1"
+   }
+  },
+  {
+   "id": "tool:betterleaks",
+   "source": "tool",
+   "name": "Betterleaks",
+   "path": null,
+   "installed": "2.0.1",
+   "candidates": [
+    {
+     "version": "2.0.3",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "2.0.3",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Wait",
+   "reasons": [
+    "Version 2.0.3 is only 1 day old. Waiting 3 days lets others find problems first."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:betterleaks/betterleaks"
+   }
+  },
+  {
+   "id": "flatpak:user/org.signal.Signal//stable",
+   "source": "flatpak",
+   "name": "Signal",
+   "path": null,
+   "installed": "7.84.0",
+   "candidates": [
+    {
+     "version": "7.85.0",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "7.85.0",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Update",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Update",
+    "Backup",
+    "Rollback",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "new_commit": "2f58f77a55c10b30f4d015e94788168683fd832d24c092203c1f9f168fe90e88"
+   }
+  },
+  {
+   "id": "uv:serena-agent",
+   "source": "uv",
+   "name": "serena-agent",
+   "path": null,
+   "installed": "1.7.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Held",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Keep",
+   "reasons": [
+    "You asked to keep this version."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:antigravity",
+   "source": "tool",
+   "name": "Antigravity",
+   "path": null,
+   "installed": "2.33.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": {
+    "CannotCheck": "The maker does not say which version is the newest."
+   },
+   "stage": "Everyday",
+   "risk": "Careful",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "other:/home/you/.local/bin/recorder",
+   "source": "other",
+   "name": "recorder",
+   "path": "/home/you/.local/bin/recorder",
+   "installed": null,
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "NotManaged",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [
+    "No package manager knows this program, so nobody checks it for new versions."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/com.google.Chrome//stable",
+   "source": "flatpak",
+   "name": "Chrome",
+   "path": null,
+   "installed": "146.0.7680.80",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.mozilla.Thunderbird//stable",
+   "source": "flatpak",
+   "name": "Thunderbird",
+   "path": null,
+   "installed": "147.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.inkscape.Inkscape//stable",
+   "source": "flatpak",
+   "name": "Inkscape",
+   "path": null,
+   "installed": "1.4.3",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.kde.krita//stable",
+   "source": "flatpak",
+   "name": "Krita",
+   "path": null,
+   "installed": "5.2.14",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/com.obsproject.Studio//stable",
+   "source": "flatpak",
+   "name": "OBS Studio",
+   "path": null,
+   "installed": "32.0.4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.libreoffice.LibreOffice//stable",
+   "source": "flatpak",
+   "name": "LibreOffice",
+   "path": null,
+   "installed": "25.8.4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/md.obsidian.Obsidian//stable",
+   "source": "flatpak",
+   "name": "Obsidian",
+   "path": null,
+   "installed": "1.10.6",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.audacityteam.Audacity//stable",
+   "source": "flatpak",
+   "name": "Audacity",
+   "path": null,
+   "installed": "3.7.6",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.blender.Blender//stable",
+   "source": "flatpak",
+   "name": "Blender",
+   "path": null,
+   "installed": "5.0.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/com.github.tchx84.Flatseal//stable",
+   "source": "flatpak",
+   "name": "Flatseal",
+   "path": null,
+   "installed": "2.4.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.gnome.Calculator//stable",
+   "source": "flatpak",
+   "name": "Calculator",
+   "path": null,
+   "installed": "49.2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/org.videolan.VLC//stable",
+   "source": "flatpak",
+   "name": "VLC",
+   "path": null,
+   "installed": "3.0.24",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "flatpak:user/com.spotify.Client//stable",
+   "source": "flatpak",
+   "name": "Spotify",
+   "path": null,
+   "installed": "1.2.76",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:typescript",
+   "source": "npm",
+   "name": "typescript",
+   "path": null,
+   "installed": "6.0.2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:prettier",
+   "source": "npm",
+   "name": "prettier",
+   "path": null,
+   "installed": "3.7.4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:pnpm",
+   "source": "npm",
+   "name": "pnpm",
+   "path": null,
+   "installed": "11.2.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:yarn",
+   "source": "npm",
+   "name": "yarn",
+   "path": null,
+   "installed": "1.22.22",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:eslint",
+   "source": "npm",
+   "name": "eslint",
+   "path": null,
+   "installed": "10.0.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:vercel",
+   "source": "npm",
+   "name": "vercel",
+   "path": null,
+   "installed": "50.1.3",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:wrangler",
+   "source": "npm",
+   "name": "wrangler",
+   "path": null,
+   "installed": "4.56.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:serve",
+   "source": "npm",
+   "name": "serve",
+   "path": null,
+   "installed": "14.2.5",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:npm-check-updates",
+   "source": "npm",
+   "name": "npm-check-updates",
+   "path": null,
+   "installed": "19.2.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:@biomejs/biome",
+   "source": "npm",
+   "name": "biome",
+   "path": null,
+   "installed": "2.3.10",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:tsx",
+   "source": "npm",
+   "name": "tsx",
+   "path": null,
+   "installed": "4.21.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:playwright",
+   "source": "npm",
+   "name": "playwright",
+   "path": null,
+   "installed": "1.58.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "npm:http-server",
+   "source": "npm",
+   "name": "http-server",
+   "path": null,
+   "installed": "14.1.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:ruff",
+   "source": "uv",
+   "name": "ruff",
+   "path": null,
+   "installed": "0.15.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:black",
+   "source": "uv",
+   "name": "black",
+   "path": null,
+   "installed": "26.1.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:httpie",
+   "source": "uv",
+   "name": "httpie",
+   "path": null,
+   "installed": "3.2.4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:yt-dlp",
+   "source": "uv",
+   "name": "yt-dlp",
+   "path": null,
+   "installed": "2026.12.8",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:poetry",
+   "source": "uv",
+   "name": "poetry",
+   "path": null,
+   "installed": "2.3.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:pre-commit",
+   "source": "uv",
+   "name": "pre-commit",
+   "path": null,
+   "installed": "4.5.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:mypy",
+   "source": "uv",
+   "name": "mypy",
+   "path": null,
+   "installed": "1.19.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:tldr",
+   "source": "uv",
+   "name": "tldr",
+   "path": null,
+   "installed": "3.4.4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:litellm",
+   "source": "uv",
+   "name": "litellm",
+   "path": null,
+   "installed": "1.81.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:crawl4ai",
+   "source": "uv",
+   "name": "crawl4ai",
+   "path": null,
+   "installed": "0.8.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "uv:huggingface-hub",
+   "source": "uv",
+   "name": "huggingface-hub",
+   "path": null,
+   "installed": "1.3.2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:claude",
+   "source": "tool",
+   "name": "Claude Code",
+   "path": null,
+   "installed": "2.1.354",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "claude"
+   }
+  },
+  {
+   "id": "tool:opencode",
+   "source": "tool",
+   "name": "OpenCode",
+   "path": null,
+   "installed": "2.5.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:anomalyco/opencode"
+   }
+  },
+  {
+   "id": "tool:herdr",
+   "source": "tool",
+   "name": "Herdr",
+   "path": null,
+   "installed": "0.9.3",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:ogulcancelik/herdr"
+   }
+  },
+  {
+   "id": "tool:orca",
+   "source": "tool",
+   "name": "Orca",
+   "path": null,
+   "installed": "1.4.319",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:stablyai/orca"
+   }
+  },
+  {
+   "id": "tool:gitleaks",
+   "source": "tool",
+   "name": "Gitleaks",
+   "path": null,
+   "installed": "8.30.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:snipt",
+   "source": "tool",
+   "name": "Snipt",
+   "path": null,
+   "installed": "0.8.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "none:Our own program. It updates itself from its own menu."
+   }
+  },
+  {
+   "id": "tool:aws",
+   "source": "tool",
+   "name": "AWS command line",
+   "path": null,
+   "installed": "2.44.7",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "rst:https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst"
+   }
+  },
+  {
+   "id": "tool:llama-cpp",
+   "source": "tool",
+   "name": "llama.cpp",
+   "path": null,
+   "installed": "1.2.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "github:ggml-org/llama.cpp"
+   }
+  },
+  {
+   "id": "tool:qoder",
+   "source": "tool",
+   "name": "Qoder",
+   "path": null,
+   "installed": "0.3.2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "feed": "npm:@qoder-ai/qodercli"
+   }
+  },
+  {
+   "id": "tool:ghostty",
+   "source": "tool",
+   "name": "Ghostty",
+   "path": null,
+   "installed": "1.3.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:noctalia",
+   "source": "tool",
+   "name": "Noctalia",
+   "path": null,
+   "installed": "5.8.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:helix",
+   "source": "tool",
+   "name": "Helix",
+   "path": null,
+   "installed": "26.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:zellij",
+   "source": "tool",
+   "name": "Zellij",
+   "path": null,
+   "installed": "0.44.1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:lazygit",
+   "source": "tool",
+   "name": "lazygit",
+   "path": null,
+   "installed": "0.58.0",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:bun",
+   "source": "tool",
+   "name": "Bun",
+   "path": null,
+   "installed": "1.4.2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "tool:deno",
+   "source": "tool",
+   "name": "Deno",
+   "path": null,
+   "installed": "2.6.3",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Backup",
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:paru",
+   "source": "aur",
+   "name": "paru",
+   "path": null,
+   "installed": "2.2.1-1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:visual-studio-code-bin",
+   "source": "aur",
+   "name": "visual-studio-code-bin",
+   "path": null,
+   "installed": "1.108.0-1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:cube-bin",
+   "source": "aur",
+   "name": "cube-bin",
+   "path": null,
+   "installed": "3.2.1-1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:localsend-bin",
+   "source": "aur",
+   "name": "localsend-bin",
+   "path": null,
+   "installed": "1.17.0-2",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:bibata-cursor-theme-bin",
+   "source": "aur",
+   "name": "bibata-cursor-theme-bin",
+   "path": null,
+   "installed": "2.0.7-1",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "aur:hyprshot",
+   "source": "aur",
+   "name": "hyprshot",
+   "path": null,
+   "installed": "1.3.0-4",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Uninstall"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:mindbook",
+   "source": "project",
+   "name": "mindbook",
+   "path": null,
+   "installed": "1.2",
+   "candidates": [
+    {
+     "version": "1.3",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.3",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Projects",
+   "risk": "Careful",
+   "advice": "YourCall",
+   "reasons": [
+    "GitHub has version 1.3 with 3 new changes. Newest: “Notes open twice as fast”"
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Test",
+    "Backup",
+    "Update",
+    "Rollback"
+   ],
+   "in_use": [],
+   "details": [
+    "Your own project.",
+    "Server: github.com/you/mindbook",
+    "Branch: main",
+    "New versions: v1.3",
+    "New on GitHub:",
+    "  Notes open twice as fast",
+    "  Search finds words with accents",
+    "  Repairs the export to PDF",
+    "Also on this computer:",
+    "  /home/you/old/mindbook (a copy, branch main)"
+   ],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:qcheck",
+   "source": "project",
+   "name": "qcheck",
+   "path": null,
+   "installed": "0.9",
+   "candidates": [
+    {
+     "version": "1.0",
+     "channel": "Stable",
+     "published": 1796272000
+    }
+   ],
+   "target": {
+    "version": "1.0",
+    "channel": "Stable",
+    "published": 1796272000
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Projects",
+   "risk": "Careful",
+   "advice": "YourCall",
+   "reasons": [
+    "No checks are set up, so the new work cannot be tested first.",
+    "Codeberg has 1 new change. Newest: “Counts lines in empty files”"
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Test",
+    "Backup",
+    "Update",
+    "Rollback"
+   ],
+   "in_use": [],
+   "details": [
+    "Somebody else's repository.",
+    "Server: codeberg.org/someone/qcheck",
+    "Branch: main",
+    "New on Codeberg:",
+    "  Counts lines in empty files"
+   ],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:orbit",
+   "source": "project",
+   "name": "orbit",
+   "path": null,
+   "installed": "main",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Projects",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [
+    "Nothing new on GitHub. This computer has 4 changes that GitHub does not have."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Test",
+    "Backup"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:verre",
+   "source": "project",
+   "name": "verre",
+   "path": null,
+   "installed": "main",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": {
+    "CannotCheck": "git.example.org waits for your yes. Nothing here shows that you use this server, so it was not asked."
+   },
+   "stage": "Projects",
+   "risk": "Low",
+   "advice": "YourCall",
+   "reasons": [],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [],
+   "in_use": [],
+   "details": [
+    "Somebody else's repository.",
+    "Server: git.example.org/someone/verre",
+    "Branch: main"
+   ],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {
+    "waits_for_yes": "git.example.org"
+   }
+  },
+  {
+   "id": "project:update-all",
+   "source": "project",
+   "name": "update-all",
+   "path": null,
+   "installed": "main",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Projects",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [
+    "It is only on this computer: no server is set up for it."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Test",
+    "Backup"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:testbox",
+   "source": "project",
+   "name": "lazy.nvim",
+   "path": null,
+   "installed": "306a055",
+   "candidates": [],
+   "target": {
+    "version": "bd97f99",
+    "channel": "Stable",
+    "published": null
+   },
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Projects",
+   "risk": "Low",
+   "advice": "Wait",
+   "reasons": [
+    "Belongs to nvim, which looks after it itself.",
+    "GitHub has 8 new changes. Newest: “Faster start”"
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "project:tisserand",
+   "source": "project",
+   "name": "tisserand",
+   "path": null,
+   "installed": "main",
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Current",
+   "stage": "Projects",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [
+    "Nothing new on GitLab."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [
+    "Test",
+    "Backup"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  },
+  {
+   "id": "space:packages",
+   "source": "space",
+   "name": "Old package downloads",
+   "path": null,
+   "installed": null,
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Space",
+   "risk": "Low",
+   "advice": "YourCall",
+   "reasons": [
+    "All but the two newest files of each package."
+   ],
+   "undo": "This cannot be undone, but nothing you made is in there.",
+   "actions": [
+    "Clean"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": 3100000000,
+   "meta": {}
+  },
+  {
+   "id": "space:cargo",
+   "source": "space",
+   "name": "Rust build downloads",
+   "path": null,
+   "installed": null,
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Space",
+   "risk": "Low",
+   "advice": "YourCall",
+   "reasons": [
+    "Used when building Rust programs. They are downloaded again when needed."
+   ],
+   "undo": "This cannot be undone, but nothing you made is in there.",
+   "actions": [
+    "Clean"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": 1900000000,
+   "meta": {}
+  },
+  {
+   "id": "space:npm",
+   "source": "space",
+   "name": "npm downloads",
+   "path": null,
+   "installed": null,
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "Available",
+   "stage": "Space",
+   "risk": "Low",
+   "advice": "YourCall",
+   "reasons": [
+    "Copies kept to install faster. They are downloaded again when needed."
+   ],
+   "undo": "This cannot be undone, but nothing you made is in there.",
+   "actions": [
+    "Clean"
+   ],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": 1000000000,
+   "meta": {}
+  },
+  {
+   "id": "other:/home/you/.local/bin/agent-browser",
+   "source": "other",
+   "name": "agent-browser",
+   "path": "/home/you/.local/bin/agent-browser",
+   "installed": null,
+   "candidates": [],
+   "target": null,
+   "channel": "Stable",
+   "status": "NotManaged",
+   "stage": "Everyday",
+   "risk": "Low",
+   "advice": "Nothing",
+   "reasons": [
+    "No package manager knows this program, so nobody checks it for new versions."
+   ],
+   "undo": "The old version is saved first and can be put back.",
+   "actions": [],
+   "in_use": [],
+   "details": [],
+   "notes_url": null,
+   "bytes": null,
+   "meta": {}
+  }
+ ],
+ "problems": [],
+ "opinions": {
+  "system:pacman": [
+   "fine",
+   "important",
+   [],
+   "A new kernel and graphics driver with repairs. Nobody with this kind of computer reports trouble."
+  ],
+  "npm:agent-browser": [
+   "fine",
+   "important",
+   [
+    "npm:npm"
+   ],
+   "Slow pages load again. It needs the new npm."
+  ],
+  "rustup:stable": [
+   "fine",
+   "normal",
+   [],
+   "Projects that ask for a fixed version keep it."
+  ],
+  "uv:piper-tts": [
+   "fine",
+   "important",
+   [],
+   "Long texts are read aloud more reliably and need less memory."
+  ],
+  "npm:npm": [
+   "fine",
+   "none",
+   [],
+   "Small repairs inside npm itself."
+  ],
+  "flatpak:user/dev.zed.Zed//stable": [
+   "fine",
+   "normal",
+   [],
+   "Faster search and small repairs in the editor."
+  ],
+  "flatpak:user/org.gimp.GIMP//stable": [
+   "fine",
+   "normal",
+   [],
+   "Small repairs, your pictures and settings stay as they are."
+  ],
+  "tool:omp": [
+   "fine",
+   "important",
+   [],
+   "Mostly repairs. The one change that breaks something concerns people who build on it."
+  ],
+  "tool:uv": [
+   "fine",
+   "normal",
+   [],
+   "Small improvements, no confirmed problems."
+  ],
+  "tool:jackett": [
+   "fine",
+   "important",
+   [],
+   "A routine update that keeps the search sites working."
+  ],
+  "uv:docling-mcp": [
+   "fine",
+   "normal",
+   [],
+   "There were no notes to read, so little is known about it."
+  ],
+  "npm:@openai/codex": [
+   "fine",
+   "critical",
+   [],
+   "A project you open can no longer run commands without asking you."
+  ],
+  "tool:hermes": [
+   "wait",
+   "normal",
+   [],
+   "Two people lost their settings with this version, a repair is announced."
+  ],
+  "aur:lazydocker-bin": [
+   "fine",
+   "normal",
+   [],
+   "Small repairs, and it is packed the same way as before."
+  ],
+  "aur:wps-office": [
+   "stop",
+   "normal",
+   [],
+   "The maker's file now has another address, so look at the build file yourself."
+  ],
+  "npm:freehand-ai": [
+   "fine",
+   "normal",
+   [],
+   "Small improvements in a test version."
+  ],
+  "tool:pi": [
+   "fine",
+   "normal",
+   [],
+   "New choices, and faster in long talks."
+  ],
+  "tool:betterleaks": [
+   "fine",
+   "important",
+   [],
+   "Small repairs in how it looks for passwords."
+  ],
+  "flatpak:user/org.signal.Signal//stable": [
+   "fine",
+   "none",
+   [],
+   "Only repairs for other systems."
+  ],
+  "npm:hermes-web": [
+   "fine",
+   "normal",
+   [
+    "tool:hermes"
+   ],
+   "Pages for Hermes that load faster."
+  ]
+ },
+ "run": {
+  "tool:jackett": {
+   "RolledBack": "The new version did not start."
+  }
+ },
+ "history": [
+  {
+   "id": "1797655600000-002",
+   "plan": {
+    "item": "npm:typescript",
+    "name": "typescript",
+    "action": "Update",
+    "from": "6.0.1",
+    "to": "6.0.2",
+    "steps": [],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "",
+    "busy": []
+   },
+   "started": 1797655600,
+   "finished": 1797655654,
+   "outcome": "Done",
+   "backup": null
+  },
+  {
+   "id": "1797655000000-001",
+   "plan": {
+    "item": "system:pacman",
+    "name": "CachyOS system",
+    "action": "Update",
+    "from": "1349 packages",
+    "to": "64 updates",
+    "steps": [],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "",
+    "busy": []
+   },
+   "started": 1797655000,
+   "finished": 1797655047,
+   "outcome": "Done",
+   "backup": null
+  },
+  {
+   "id": "1797051400000-003",
+   "plan": {
+    "item": "tool:omp",
+    "name": "OMP",
+    "action": "Rollback",
+    "from": "19.5.2",
+    "to": "19.5.1",
+    "steps": [],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "",
+    "busy": []
+   },
+   "started": 1797051400,
+   "finished": 1797051461,
+   "outcome": "Done",
+   "backup": null
+  },
+  {
+   "id": "1797050200000-001",
+   "plan": {
+    "item": "tool:omp",
+    "name": "OMP",
+    "action": "Update",
+    "from": "19.5.1",
+    "to": "19.5.2",
+    "steps": [
+     {
+      "Backup": {
+       "paths": [
+        "/home/you/.local/bin/omp"
+       ]
+      }
+     },
+     {
+      "Swap": {
+       "from": "omp",
+       "to": "/home/you/.local/bin/omp"
+      }
+     }
+    ],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "The old version is saved first and can be put back.",
+    "busy": []
+   },
+   "started": 1797050200,
+   "finished": 1797050247,
+   "outcome": "Done",
+   "backup": "/home/you/update-all/backups/1797050200000-001"
+  },
+  {
+   "id": "1797049600000-000",
+   "plan": {
+    "item": "uv:crawl4ai",
+    "name": "crawl4ai",
+    "action": "Update",
+    "from": "0.7.8",
+    "to": "0.8.0",
+    "steps": [],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "",
+    "busy": []
+   },
+   "started": 1797049600,
+   "finished": 1797049640,
+   "outcome": {
+    "Skipped": "You stopped the run."
+   },
+   "backup": null
+  }
+ ],
+ "bases": {
+  "linux-cachyos-headers": "linux-cachyos",
+  "linux-cachyos-lts-headers": "linux-cachyos-lts",
+  "systemd-libs": "systemd",
+  "vulkan-swrast": "mesa",
+  "pipewire-audio": "pipewire",
+  "vlc-plugin-fluidsynth": "vlc",
+  "vlc-plugin-freetype": "vlc",
+  "vlc-plugin-opus": "vlc",
+  "vlc-plugin-svg": "vlc"
+ },
+ "links": {
+  "system:pacman": [
+   "https://archlinux.org/news/",
+   "https://docs.mesa3d.org/relnotes/26.3.3.html"
+  ],
+  "tool:hermes": [
+   "https://github.com/example/hermes/issues/1",
+   "https://github.com/example/hermes/issues/2"
+  ]
+ },
+ "kernel": "linux-cachyos",
+ "changes": {
+  "system:pacman": [
+   "audacity 3.7.5-1 -> 3.7.6-1"
+  ]
+ },
+ "unread": [
+  "uv:docling-mcp"
+ ]
+}

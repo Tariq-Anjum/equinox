@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Equinox
+Comment=Check and update everything on this computer
+Exec=@BIN@
+Icon=local.update_all
+Terminal=false
+Categories=System;PackageManager;
+StartupNotify=true

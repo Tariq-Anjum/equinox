@@ -1,0 +1,36 @@
+{
+  "id": "1797963551967-002",
+  "plan": {
+    "item": "flatpak:org.freedesktop.Platform.GL.default//25.08",
+    "name": "Mesa",
+    "action": "Update",
+    "from": "26.2.7 (build faea141)",
+    "to": "26.2.7 (build fdb54f2)",
+    "steps": [
+      {
+        "Terminal": {
+          "commands": [
+            [
+              "sudo",
+              "flatpak",
+              "update",
+              "--system",
+              "org.freedesktop.Platform.GL.default//25.08"
+            ]
+          ]
+        }
+      }
+    ],
+    "before": null,
+    "check": null,
+    "warnings": [],
+    "undo": "The previous build can be downloaded again while the store still keeps it.",
+    "busy": []
+  },
+  "started": 1797963842,
+  "finished": 1797963842,
+  "outcome": {
+    "Skipped": "You stopped the run."
+  },
+  "backup": null
+}

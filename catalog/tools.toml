@@ -1,0 +1,200 @@
+# Tools that no package manager looks after. Adding one = adding a [[tool]] table.
+# Your own additions can go in ~/.config/update-all/tools.toml (same format).
+#
+# version : arguments that print the version, or "asar" for desktop apps built with Electron, "appimage", or "none" when it cannot say
+# exit    : what the program answers after printing its version, when that is not 0
+# feed    : github:owner/repo | gitlab:server/group/project | forgejo:server/owner/repo (also Codeberg and Gitea) | git:address (versions from tags, any server)
+#           npm:package | json:url#field | text:url (a file that only holds the version) | rst:url | page:url | claude | none:reason
+#           file:url (the maker only offers one file, always the newest: compared by its content)
+# package : npm:name or PyPI:name, the same program in the public lists of security holes; leave it out unless name and version numbers are certainly the same
+# update  : command with {path} and {v}; or leave it out and give `asset`, the name of the file in the release, or its whole address with a `text:` feed.
+#           It must have a SHA-256: GitHub's own, a list such as SHA256SUMS in the release, or a file beside it that ends in .sha256
+# into    : where the download goes, if not to `path`. With {v} in it `path` becomes a link to it
+# by_hand : what to do when this app cannot install it
+# exact   : the update command can install any version (otherwise only the newest)
+# files   : what a backup must contain to bring the program back
+# live    : safe to update while it is running
+
+[[tool]]
+id = "claude"
+name = "Claude Code"
+path = "~/.local/bin/claude"
+feed = "claude"
+package = "npm:@anthropic-ai/claude-code"
+update = ["{path}", "install", "{v}"]
+exact = true
+live = true
+files = ["~/.local/bin/claude"]
+claims = ["~/.local/share/claude"]
+notes_url = "https://code.claude.com/docs/en/changelog"
+
+[[tool]]
+id = "opencode"
+name = "OpenCode"
+path = "~/.opencode/bin/opencode"
+feed = "github:anomalyco/opencode"
+package = "npm:@opencode/cli"
+update = ["{path}", "upgrade", "{v}", "--method", "curl"]
+exact = true
+files = ["~/.opencode/bin/opencode"]
+claims = ["~/.opencode"]
+
+[[tool]]
+id = "grok"
+name = "Grok"
+path = "~/.grok/bin/agent-host"
+feed = "text:https://x.ai/cli/unified/latest"
+asset = "https://x.ai/cli/unified/agent-host-{v}-linux-x86_64"
+into = "~/.grok/downloads/agent-host-{v}-linux-x86_64"
+files = ["~/.grok/bin", "~/.grok/downloads"]
+claims = ["~/.grok", "~/.local/bin/grok", "~/.local/bin/agent", "~/.local/bin/cursor-agent", "~/.local/bin/cursor"]
+notes_url = "https://docs.x.ai"
+
+[[tool]]
+id = "agy"
+name = "Antigravity command line"
+path = "~/.local/bin/agy"
+feed = "json:https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/linux_amd64.json#version"
+update = ["{path}", "update"]
+files = ["~/.local/bin/agy"]
+careful = true
+notes_url = "https://antigravity.google/releases"
+
+[[tool]]
+id = "antigravity-desktop"
+name = "Antigravity desktop"
+path = "~/.local/opt/Antigravity-x64/antigravity"
+version = ["asar"]
+feed = "page:https://antigravity.google/releases"
+files = ["~/.local/opt/Antigravity-x64"]
+claims = ["~/.local/opt/Antigravity-x64"]
+notes = "The maker publishes no checkable download list, so download it by hand from the release page."
+careful = true
+notes_url = "https://antigravity.google/download"
+
+[[tool]]
+id = "omp"
+name = "OMP"
+path = "~/.local/bin/omp"
+feed = "github:can1357/oh-my-pi"
+package = "npm:@oh-my-pi/pi-coding-agent"
+asset = "omp-linux-x64"
+files = ["~/.local/bin/omp"]
+
+[[tool]]
+id = "qoder"
+name = "Qoder"
+path = "~/.local/bin/qodercli"
+feed = "npm:@qoder-ai/qodercli"
+package = "npm:@qoder-ai/qodercli"
+update = ["{path}", "update"]
+files = ["~/.local/bin/qodercli", "~/.qoder/bin/qodercli"]
+claims = ["~/.qoder"]
+notes_url = "https://qoder.com"
+
+[[tool]]
+id = "hermes"
+name = "Hermes"
+path = "~/.local/bin/hermes"
+feed = "github:NousResearch/hermes-agent"
+package = "PyPI:hermes-agent"
+update = ["{path}", "update", "--yes", "--backup"]
+files = ["~/.hermes/hermes-agent", "~/.local/bin/hermes", "~/.local/bin/hermes-acp", "~/.local/bin/hermes-agent"]
+busy = ["~/.hermes/hermes-agent"]
+claims = ["~/.hermes", "~/.local/bin/hermes-acp", "~/.local/bin/hermes-agent"]
+
+[[tool]]
+id = "pi"
+name = "Pi"
+path = "~/.pi/agent/bin/pi"
+feed = "github:earendil-works/pi"
+package = "npm:@earendil-works/pi-coding-agent"
+update = ["{path}", "update", "--self"]
+files = ["~/.pi/agent/bin", "~/.pi/agent/install"]
+busy = ["~/.pi/agent/install"]
+claims = ["~/.pi", "~/.local/bin/pi-fixed", "~/.local/bin/pi-local"]
+
+[[tool]]
+id = "herdr"
+name = "Herdr"
+path = "~/.local/bin/herdr"
+feed = "github:ogulcancelik/herdr"
+asset = "herdr-linux-x86_64"
+files = ["~/.local/bin/herdr"]
+
+[[tool]]
+id = "uv"
+name = "uv (Python helper)"
+path = "~/.local/bin/uv"
+feed = "github:astral-sh/uv"
+package = "PyPI:uv"
+update = ["{path}", "self", "update", "{v}"]
+exact = true
+files = ["~/.local/bin/uv", "~/.local/bin/uvx"]
+claims = ["~/.local/bin/uvx"]
+
+[[tool]]
+id = "orca"
+name = "Orca"
+path = "~/.local/opt/orca/orca.AppImage"
+version = ["appimage"]
+feed = "github:stablyai/orca"
+asset = "orca-linux.AppImage"
+files = ["~/.local/opt/orca/orca.AppImage"]
+claims = ["~/.local/opt/orca", "~/.local/bin/orca", "~/.local/bin/orca-desktop", "~/.local/bin/orca-desktop-gui", "~/.local/bin/orca-ide"]
+notes = "It keeps your AI sessions alive. It can also update itself from its own settings."
+careful = true
+
+[[tool]]
+id = "jackett"
+name = "Jackett"
+path = "~/.local/opt/Jackett/jackett"
+exit = 1
+feed = "github:Jackett/Jackett"
+asset = "Jackett.Binaries.LinuxAMDx64.tar.gz"
+member = "Jackett"
+into = "~/.local/opt/Jackett"
+files = ["~/.local/opt/Jackett"]
+claims = ["~/.local/opt/Jackett", "~/.local/bin/jackett"]
+
+[[tool]]
+id = "betterleaks"
+name = "Betterleaks"
+path = "~/.local/bin/betterleaks"
+feed = "github:betterleaks/betterleaks"
+asset = "betterleaks_{v}_linux_x64.tar.gz"
+member = "betterleaks"
+files = ["~/.local/bin/betterleaks"]
+breaking = ["2.0.0|Version 2 renames commands (“dir” becomes “fs”) and “-v” now contacts the internet to test passwords it finds. Our publishing checks use the old commands and must be changed first."]
+
+[[tool]]
+id = "llama-cpp"
+name = "llama.cpp"
+path = "~/.local/bin/llama-server"
+feed = "github:ggml-org/llama.cpp"
+claims = ["~/.local/share/llama.cpp", "~/.local/bin/llama-bench", "~/.local/bin/llama-cli"]
+notes = "Often built from source for one graphics chip, so it is only watched here."
+breaking = ["1.0.0|Version 1 removed old commands and changed safety defaults."]
+
+[[tool]]
+id = "aws"
+name = "AWS command line"
+path = "~/.local/bin/aws"
+feed = "rst:https://raw.githubusercontent.com/aws/aws-cli/v2/CHANGELOG.rst"
+claims = ["~/.local/aws-cli", "~/.local/bin/aws_completer"]
+notes = "The maker signs downloads in a way this app does not check yet, so update it by hand."
+careful = true
+notes_url = "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html"
+
+[[tool]]
+id = "android"
+name = "Android command line"
+path = "/usr/local/bin/android"
+feed = "file:https://dl.google.com/android/cli/latest/linux_x86_64/android"
+by_hand = "Open a terminal and type: android update"
+notes_url = "https://developer.android.com/tools/agents/android-cli/release-notes"
+
+# Remarks for things found by npm, uv and the other package managers.
+[[note]]
+id = "npm:npm"
+notes = "npm updates itself here."

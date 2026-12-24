@@ -1,0 +1,13 @@
+# Equinox in the Noctalia bar. One widget, which only shows what the app has written down.
+id = "tariq-anjum/update-all"
+name = "Equinox"
+version = "0.1.0"
+plugin_api = 60
+author = "Tariq Anjum"
+icon = "refresh"
+description = "How much of this computer is up to date, and how many updates are ready. A click opens Equinox."
+tags = ["updates", "status"]
+
+[[widget]]
+id = "status"
+entry = "widget.luau"

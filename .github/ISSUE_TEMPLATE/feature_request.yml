@@ -1,0 +1,11 @@
+name: Ask for something new
+description: A feature, a tool Equinox should know, or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the idea and when you would use it. For a tool, add where its versions are published.
+    validations:
+      required: true

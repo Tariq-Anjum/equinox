@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# A pretend "noctalia" for tests/bar.rs. Its settings are files in $PRETEND, and every call is written down there.
+# FAIL_AT=n refuses call n, LATE=s switches the add-on s seconds after it was asked, EDIT=command: somebody else changes the bar at the first such call, and a config-set is refused then.
+[ "$1" != --version ] || { echo "noctalia v${PRETEND_VERSION:-5.8.0} (v${PRETEND_VERSION:-5.8.0})"; exit; }
+shift
+echo "$*" >>"$PRETEND/calls"
+[ "$(wc -l <"$PRETEND/calls")" != "${FAIL_AT:-0}" ] || { echo "error: refused" >&2; exit 7; }
+key="${2//\"/}"
+ours="$XDG_CONFIG_HOME/noctalia/update-all.toml"
+manifest="$XDG_DATA_HOME/noctalia/plugins/update-all/plugin.toml"
+switch() {
+  if [ -n "${LATE:-}" ]; then (sleep "$LATE"; echo "$1" >"$PRETEND/plugins.enabled") >/dev/null 2>&1 & else echo "$1" >"$PRETEND/plugins.enabled"; fi
+}
+edited=""
+if [ "$1" = "${EDIT:-}" ] && [ ! -e "$PRETEND/edited" ]; then
+  edited=yes
+  echo "[ 'tray', 'notifications', 'mine' ]" | tee "$PRETEND/bar.default.end" >"$PRETEND/edited"
+fi
+case "$1" in
+  status) echo running ;;
+  config-get) cat "$PRETEND/$key" 2>/dev/null || { echo "error: path not found: $key" >&2; exit 1; } ;;
+  config-set)
+    # The real one takes only what can be read as a list.
+    [[ $3 == \[*\] && $3 != *,\ ,* ]] || { echo "error: invalid value" >&2; exit 1; }
+    [ -z "$edited" ] || { echo "error: refused" >&2; exit 7; }
+    echo "$3" >"$PRETEND/$key" ;;
+  config-reload)
+    rm -f "$PRETEND/widget.update-all.type"
+    [ ! -e "$ours" ] || sed -n "s/^type = \"\(.*\)\"$/'\1'/p" "$ours" >"$PRETEND/widget.update-all.type" ;;
+  plugins)
+    [ "$2" != enable ] || [ -e "$manifest" ] || { echo "error: unknown plugin $3" >&2; exit 1; }
+    if [ "$2" = enable ]; then switch "[ 'other/one', '$3' ]"; else switch "[ 'other/one' ]"; fi ;;
+  *) echo "error: unknown command $1" >&2; exit 2 ;;
+esac

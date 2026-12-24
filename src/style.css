@@ -1,0 +1,202 @@
+/* Every colour comes from libadwaita's variables, which the owner's shell writes. Lengths in rem follow the text size. */
+.ua {
+  --quiet: color-mix(in srgb, currentColor 68%, transparent);
+  --hair: color-mix(in srgb, currentColor 10%, transparent);
+  --raised: color-mix(in srgb, var(--card-fg-color) 5%, var(--card-bg-color));
+  --tint-accent: color-mix(in srgb, var(--accent-color) 14%, transparent);
+  --tint-ok: color-mix(in srgb, var(--success-color) 14%, transparent);
+  --tint-warn: color-mix(in srgb, var(--warning-color) 15%, transparent);
+  --tint-bad: color-mix(in srgb, var(--error-color) 16%, transparent);
+  background: none;
+  font-weight: 500;
+}
+.ua.light {
+  --raised: color-mix(in srgb, var(--card-fg-color) 9%, var(--card-bg-color));
+  --quiet: color-mix(in srgb, currentColor 74%, transparent);
+  --tint-accent: color-mix(in srgb, var(--accent-color) 10%, transparent);
+}
+.content { background-color: var(--window-bg-color); color: var(--window-fg-color); }
+.sidebar-pane, .sidebar-pane:backdrop { background-color: color-mix(in srgb, var(--sidebar-bg-color) 80%, transparent); }
+/* Counts and the assistant stay readable while another window is in front. */
+.ua toolbarview > .bottom-bar:backdrop > windowhandle { filter: none; }
+/* Narrow it lies over the page, without blur behind it. Light, a dark picture behind it would make the text hard to read. */
+.narrow .sidebar-pane, .narrow .sidebar-pane:backdrop, .light .sidebar-pane, .light .sidebar-pane:backdrop { background-color: var(--sidebar-bg-color); }
+
+/* Inks for what is drawn by hand. */
+.ink-ok { color: var(--success-color); }
+.ink-accent { color: var(--accent-color); }
+.ink-warn { color: var(--warning-color); }
+.ink-bad { color: var(--error-color); }
+.glow { color: color-mix(in srgb, var(--accent-color) 15%, transparent); transition: color 340ms ease-out; }
+.glow.good { color: color-mix(in srgb, var(--success-color) 13%, transparent); }
+
+/* Text */
+.muted, .explain, .hero-sub, .hint, .row-line, .ring-words, .group-count { color: var(--quiet); }
+.muted-small { color: var(--quiet); font-size: .84rem; }
+.heading, .row-name, .row-lead { font-weight: 700; }
+.row-lead { font-size: .9rem; font-weight: 600; }
+.warn-text, .wrong { color: var(--warning-color); font-weight: 600; }
+.tag { font-size: .82rem; font-weight: 600; color: var(--quiet); border: 1px solid var(--hair); border-radius: 7px; padding: 0 6px; }
+
+/* Buttons */
+.ua button { transition: background-color 160ms ease-out, transform 110ms ease-out, opacity 160ms ease-out; }
+.ua button:active { transform: scale(.97); }
+.ua button:focus-visible, .ua checkbutton:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 1px; }
+.ua button.bare { min-width: 44px; min-height: 44px; padding: 0; border-radius: 12px; background: none; box-shadow: none; }
+.ua button.bare:hover { background-color: var(--hair); }
+.ua button.soft, .ua button.main, .ua button.destructive-action { min-height: 46px; padding: 0 20px; border-radius: 15px; font-weight: 700; }
+.ua button.soft { background-color: var(--raised); color: var(--card-fg-color); }
+.ua button.soft:hover { background-color: color-mix(in srgb, var(--card-fg-color) 12%, var(--card-bg-color)); }
+.ua button.main { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
+.ua button.main:hover { background-color: color-mix(in srgb, var(--accent-bg-color) 90%, var(--accent-fg-color)); }
+/* The light look's own blue is too pale for white text. */
+.ua.light button.main { background-color: color-mix(in srgb, var(--accent-bg-color) 82%, black); }
+.ua button:disabled { opacity: 1; filter: none; }
+.ua button.main:disabled, .ua button.main.off, .ua.light button.main:disabled, .ua.light button.main.off, .ua button.soft:disabled { background-color: var(--raised); color: color-mix(in srgb, var(--card-fg-color) 68%, transparent); }
+.ua button.hero-button { min-height: 50px; padding: 0 26px; border-radius: 16px; font-size: 1.03rem; margin-top: 16px; }
+.ua button.link-text { min-height: 44px; padding: 0 10px; border-radius: 12px; color: var(--accent-color); font-weight: 650; font-size: .9rem; }
+
+.ua button.link-text:focus-visible { outline-offset: -3px; }
+
+/* Home */
+.home { padding: 0 32px 40px; }
+.ring-number { font-size: 4.5rem; font-weight: 800; letter-spacing: -2px; line-height: 1; }
+.ring-words { font-weight: 600; }
+.ring-name { font-size: 1.15rem; font-weight: 750; }
+.hero-title { font-size: 1.7rem; font-weight: 800; letter-spacing: -.3px; margin: 4px 0 6px; }
+/* Its place stays, so rows do not move under the mouse when a tick changes. */
+.hint { font-size: .87rem; margin-top: 10px; min-height: 1.3em; }
+
+/* Groups and rows */
+.group { padding: 0 4px; min-height: 44px; margin-top: 10px; }
+.group-name { font-weight: 750; }
+.group-count { font-size: .9rem; font-weight: 600; }
+.row { background-color: var(--card-bg-color); color: var(--card-fg-color); border-radius: 6px; min-height: 66px; padding-right: 3px; }
+.rows > .row:first-child { border-top-left-radius: 18px; border-top-right-radius: 18px; }
+.rows > .row:last-child { border-bottom-left-radius: 18px; border-bottom-right-radius: 18px; }
+.ua button.row-open { min-height: 48px; padding: 9px 9px 9px 13px; border-radius: 0; background: none; font-weight: 500; }
+.ua button.row-open:active { transform: none; }
+.ua button.row-open:focus-visible { outline-offset: -4px; border-radius: 14px; }
+.row:hover { background-color: var(--raised); }
+.row-line { font-size: .9rem; }
+.row .monospace { font-size: .84rem; font-weight: 600; }
+.row .fill { color: var(--tint-accent); }
+.row { transition: background-color 160ms ease-out; }
+.later > box { opacity: .72; }
+.waiting { min-width: 200px; min-height: 9px; margin: 6px 0 5px; border-radius: 5px; background-color: var(--hair); }
+.tile { min-width: 40px; min-height: 40px; border-radius: 12px; }
+.tile.accent { background-color: var(--tint-accent); color: var(--accent-color); }
+.tile.ok { background-color: var(--tint-ok); color: var(--success-color); }
+.tile.warn { background-color: var(--tint-warn); color: var(--warning-color); }
+.tile.plain { background-color: var(--hair); }
+
+/* The round control */
+.ua checkbutton.round { min-width: 44px; min-height: 44px; padding: 0; border-radius: 14px; }
+checkbutton.round check { min-width: 17px; min-height: 17px; padding: 5.5px; margin: 0 8px; border-radius: 99px; -gtk-icon-size: 17px; box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 48%, transparent); }
+checkbutton.round check:checked { -gtk-icon-source: -gtk-icontheme("ua-check-symbolic"); box-shadow: none; }
+checkbutton.look check:not(:checked) { background-color: var(--tint-warn); color: var(--warning-color); box-shadow: none; }
+/* Asks nothing of the owner. */
+checkbutton.wait check:not(:checked) { background-color: var(--hair); color: var(--quiet); box-shadow: none; }
+checkbutton.wait check:not(:checked) { -gtk-icon-source: -gtk-icontheme("ua-clock-symbolic"); }
+checkbutton.look check:not(:checked) { -gtk-icon-source: -gtk-icontheme("ua-hand-stop-symbolic"); }
+.mark { min-width: 28px; min-height: 28px; border-radius: 99px; }
+.mark.ok { background-color: var(--success-color); color: var(--window-bg-color); }
+.mark.warn { background-color: var(--tint-warn); color: var(--warning-color); }
+.mark.bad { background-color: var(--tint-bad); color: var(--error-color); }
+.mark.plain, .mark.quiet { color: var(--quiet); }
+.mark.off { box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 40%, transparent); }
+
+/* Rows come in once */
+@keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.arrive > .row { animation: arrive 340ms ease-out backwards; }
+.arrive > .row:nth-child(2) { animation-delay: 40ms; }
+.arrive > .row:nth-child(3) { animation-delay: 80ms; }
+.arrive > .row:nth-child(4) { animation-delay: 120ms; }
+.arrive > .row:nth-child(5) { animation-delay: 160ms; }
+.arrive > .row:nth-child(6) { animation-delay: 200ms; }
+.arrive > .row:nth-child(7) { animation-delay: 240ms; }
+.arrive > .row:nth-child(n+8) { animation-delay: 280ms; }
+
+/* Side bar */
+.side { padding: 4px 10px 10px; }
+.side-head { padding-left: 8px; }
+.brand { font-size: 1.05rem; font-weight: 750; }
+.part { font-size: .82rem; font-weight: 700; color: var(--quiet); padding: 14px 11px 5px; }
+.side entry { min-height: 44px; border-radius: 12px; background-color: var(--hair); }
+.ua button.place { min-height: 44px; padding: 0 9px 0 11px; border-radius: 12px; font-size: .97rem; font-weight: 600; color: color-mix(in srgb, var(--sidebar-fg-color) 76%, transparent); }
+.ua button.place.chosen { background-color: var(--tint-accent); color: var(--accent-color); }
+.ua.light button.place.chosen { color: color-mix(in srgb, var(--accent-color) 88%, var(--sidebar-fg-color)); }
+/* A digit can reach a hair further than GTK thinks, and that hair stayed on the screen when the number went away. A ground nobody can see makes it clear the whole place. */
+.count { font-size: .86rem; font-weight: 700; background-color: color-mix(in srgb, currentcolor .5%, transparent); }
+.count.hot { background-color: var(--warning-color); color: var(--window-bg-color); border-radius: 9px; padding: 1px 7px; }
+.ua button.who { padding: 9px 12px; border-radius: 14px; background-color: var(--hair); color: var(--sidebar-fg-color); }
+.ua button.who.chosen { color: var(--sidebar-fg-color); outline: 2px solid var(--accent-color); outline-offset: -2px; }
+.who .tile { min-width: 30px; min-height: 30px; border-radius: 10px; -gtk-icon-size: 18px; }
+
+/* Both title bars have one height, and room for a 44 px target. */
+.ua .content headerbar, .ua .sidebar-pane headerbar { min-height: 52px; }
+.ua .content headerbar > windowhandle > box, .ua .sidebar-pane headerbar > windowhandle > box { padding-top: 0; padding-bottom: 0; }
+.ua .content headerbar button.off { opacity: 0.4; }
+.content headerbar windowcontrols button { min-width: 44px; min-height: 44px; }
+
+/* Pages, dialogs */
+.ua dropdown > button { min-height: 34px; border-radius: 12px; }
+.ua .boxed-list { border-radius: 18px; }
+.page { padding: 12px 32px 28px; }
+/* A title at the very top needs no room above it. */
+.page > box:first-child > .group, .page > box:first-child > box:first-child > .group { margin-top: -8px; }
+.panel { background-color: var(--card-bg-color); color: var(--card-fg-color); border-radius: 18px; padding: 16px 18px; }
+.actions { padding: 4px 32px 18px; }
+.actions .hero-button { margin-top: 0; }
+.raw { margin-top: 18px; }
+.raw > box > expander-widget, .raw title { min-height: 44px; color: var(--quiet); }
+.log, .log text { background-color: var(--card-bg-color); font-size: .86rem; }
+.log { padding: 12px; border-radius: 14px; }
+.ask { padding: 26px; }
+.lock { min-width: 58px; min-height: 58px; border-radius: 20px; margin-bottom: 6px; background-color: var(--tint-accent); color: var(--accent-color); transition: background-color 160ms ease-out, color 160ms ease-out; }
+.lock.open { background-color: var(--success-color); color: var(--window-bg-color); }
+/* Two lines always, so the dialog keeps its size. */
+.explain { min-height: 2.7em; }
+.dialog-title { font-size: 1.37rem; font-weight: 800; }
+.password { min-height: 48px; border-radius: 15px; margin-top: 10px; padding: 0 14px; font-size: 1.1rem; outline: 2px solid var(--accent-color); outline-offset: -2px; }
+
+.narrow .home, .narrow .page { padding-left: 12px; padding-right: 12px; }
+.narrow .actions { padding-left: 12px; padding-right: 12px; }
+.narrow .hero-title { font-size: 1.45rem; }
+
+/* The top of a page about one thing */
+.page-head { margin: 4px 2px 6px; }
+.page-head .hero-title { margin: 0; }
+.tile.big { min-width: 72px; min-height: 72px; border-radius: 22px; }
+.tile.bad { background-color: var(--tint-bad); color: var(--error-color); }
+.bad-row .row-name { color: var(--error-color); }
+.links, .panel > button.link-text { margin-left: -10px; margin-bottom: -8px; }
+
+/* Something to set */
+.setting { padding: 9px 16px; min-height: 48px; }
+.setting:hover { background-color: var(--card-bg-color); }
+.ua button.small { min-height: 44px; padding: 0 15px; border-radius: 12px; }
+.levels { border-radius: 12px; background-color: var(--hair); }
+.levels toggle { min-height: 38px; padding: 0 11px; border-radius: 10px; font-weight: 650; font-size: .92rem; }
+.levels toggle:checked { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
+.ink-quiet { color: var(--quiet); }
+
+/* The talk */
+.feed-line { padding: 5px 4px; }
+.bubble { border-radius: 18px; padding: 11px 15px; }
+.bubble.mine { background-color: var(--accent-bg-color); color: var(--accent-fg-color); font-weight: 600; border-bottom-right-radius: 6px; margin-left: 48px; }
+.ua.light .bubble.mine, .ua.light .levels toggle:checked, .ua.light button.bare.send:not(.off) { background-color: color-mix(in srgb, var(--accent-bg-color) 82%, black); }
+.bubble.theirs, .bubble.trouble { background-color: var(--card-bg-color); color: var(--card-fg-color); border-bottom-left-radius: 6px; margin-right: 48px; }
+.bubble.trouble { box-shadow: inset 0 0 0 1px var(--error-color); }
+.bubble selection { background-color: color-mix(in srgb, currentColor 30%, transparent); }
+@keyframes breathe { 0%, 60%, 100% { opacity: .3; } 30% { opacity: 1; } }
+.dot { min-width: 7px; min-height: 7px; border-radius: 9px; background-color: var(--accent-color); animation: breathe 1.4s ease-in-out infinite; }
+.dot:nth-child(3) { animation-delay: 180ms; }
+.dot:nth-child(4) { animation-delay: 360ms; }
+.ua button.chip { min-height: 44px; padding: 0 13px; border-radius: 12px; font-weight: 600; font-size: .92rem; background: none; color: inherit; border: 1px solid var(--hair); }
+.ua button.chip:hover { background-color: var(--hair); }
+.ask-field { background-color: var(--raised); color: var(--card-fg-color); border: 1px solid var(--hair); border-radius: 18px; padding: 5px 6px 5px 18px; }
+.ask-field:focus-within { outline: 2px solid var(--accent-color); outline-offset: -2px; }
+.ask-field textview, .ask-field textview text { background: none; }
+.ua button.bare.send { background-color: var(--accent-bg-color); color: var(--accent-fg-color); border-radius: 13px; }
+.ua button.bare.send.off { background-color: var(--hair); color: var(--quiet); }

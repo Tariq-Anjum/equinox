@@ -1,0 +1,44 @@
+{
+  "id": "1797960548472-000",
+  "plan": {
+    "item": "tool:omp",
+    "name": "OMP",
+    "action": "Rollback",
+    "from": "19.6.1",
+    "to": "19.1.1",
+    "steps": [
+      {
+        "Backup": {
+          "paths": [
+            "/home/owner/.local/bin/omp"
+          ]
+        }
+      },
+      {
+        "Restore": {
+          "transaction": "1797960535924-000"
+        }
+      }
+    ],
+    "before": null,
+    "check": {
+      "argv": [
+        "/home/owner/.local/bin/omp",
+        "--version"
+      ],
+      "contains": "19.1.1",
+      "exit": 0
+    },
+    "warnings": [
+      "The saved copy of the program is put back. Settings it changed by itself may stay changed."
+    ],
+    "undo": "The program is copied first and can be put back. Settings it changed by itself may stay changed.",
+    "busy": [
+      "/home/owner/.local/bin/omp"
+    ]
+  },
+  "started": 1797960548,
+  "finished": 1797960549,
+  "outcome": "Done",
+  "backup": "/home/you/update-all/backups/1797960548472-000"
+}

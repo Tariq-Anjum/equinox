@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something went wrong, looks wrong or is hard to understand
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please take out private things first, such as folder names or the list of your programs.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you saw and what you expected. A picture helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [the system, a community package, an app or tool, a project folder, the assistant, the icon in the bar, installing Equinox, not sure]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Your system
+      placeholder: e.g. CachyOS with Hyprland

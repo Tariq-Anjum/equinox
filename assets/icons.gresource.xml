@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Only the icons the program uses. A test in src/window/style.rs compares this list with the code. -->
+<gresources>
+  <gresource prefix="/local/update_all/icons/scalable/actions">
+    <file>ua-adjustments-horizontal-symbolic.svg</file>
+    <file>ua-alert-triangle-symbolic.svg</file>
+    <file>ua-apps-symbolic.svg</file>
+    <file>ua-arrow-back-up-symbolic.svg</file>
+    <file>ua-box-symbolic.svg</file>
+    <file>ua-brand-npm-symbolic.svg</file>
+    <file>ua-brand-openai-symbolic.svg</file>
+    <file>ua-brand-python-symbolic.svg</file>
+    <file>ua-brand-rust-symbolic.svg</file>
+    <file>ua-camera-symbolic.svg</file>
+    <file>ua-check-symbolic.svg</file>
+    <file>ua-chevron-right-symbolic.svg</file>
+    <file>ua-circle-check-symbolic.svg</file>
+    <file>ua-clock-symbolic.svg</file>
+    <file>ua-cpu-symbolic.svg</file>
+    <file>ua-database-symbolic.svg</file>
+    <file>ua-device-desktop-symbolic.svg</file>
+    <file>ua-device-laptop-symbolic.svg</file>
+    <file>ua-download-symbolic.svg</file>
+    <file>ua-eraser-symbolic.svg</file>
+    <file>ua-external-link-symbolic.svg</file>
+    <file>ua-eye-off-symbolic.svg</file>
+    <file>ua-folder-code-symbolic.svg</file>
+    <file>ua-hand-stop-symbolic.svg</file>
+    <file>ua-help-hexagon-symbolic.svg</file>
+    <file>ua-history-symbolic.svg</file>
+    <file>ua-home-symbolic.svg</file>
+    <file>ua-hourglass-symbolic.svg</file>
+    <file>ua-info-circle-symbolic.svg</file>
+    <file>ua-layout-dashboard-symbolic.svg</file>
+    <file>ua-list-search-symbolic.svg</file>
+    <file>ua-lock-symbolic.svg</file>
+    <file>ua-messages-symbolic.svg</file>
+    <file>ua-news-symbolic.svg</file>
+    <file>ua-package-symbolic.svg</file>
+    <file>ua-player-pause-symbolic.svg</file>
+    <file>ua-player-play-symbolic.svg</file>
+    <file>ua-player-stop-symbolic.svg</file>
+    <file>ua-power-symbolic.svg</file>
+    <file>ua-progress-check-symbolic.svg</file>
+    <file>ua-puzzle-symbolic.svg</file>
+    <file>ua-refresh-symbolic.svg</file>
+    <file>ua-send-symbolic.svg</file>
+    <file>ua-settings-symbolic.svg</file>
+    <file>ua-shield-check-symbolic.svg</file>
+    <file>ua-sparkles-symbolic.svg</file>
+    <file>ua-stack-2-symbolic.svg</file>
+    <file>ua-terminal-2-symbolic.svg</file>
+    <file>ua-thumb-up-symbolic.svg</file>
+    <file>ua-trash-symbolic.svg</file>
+    <file>ua-users-group-symbolic.svg</file>
+    <file>ua-volume-symbolic.svg</file>
+    <file>ua-world-symbolic.svg</file>
+  </gresource>
+</gresources>
