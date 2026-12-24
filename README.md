@@ -56,7 +56,7 @@ You need Arch Linux or a relative of it, on a normal 64-bit PC, brought up to da
 **1.** What it needs from the system:
 
 ```sh
-sudo pacman -Syu --needed gtk4 libadwaita pacman-contrib bubblewrap curl
+sudo pacman -Syu --needed gtk4 libadwaita pacman-contrib fakeroot bubblewrap git curl
 ```
 
 **2.** Equinox itself, ready-made:
@@ -111,7 +111,7 @@ It answers in a sentence or two: fine, wait, or stop, and where it read that.
 - **The system update wants automatic snapshots** (`snapper` with `snap-pac`). Without them there is no way back, so Equinox does not offer it.
 - One system package alone cannot be put back; you go back to the snapshot in the start menu.
 - Going back brings back a program, not settings that the newer version has already changed.
-- Community packages are made by volunteers. Only routine changes are done in the window; everything else waits for you.
+- Community packages (AUR) are looked up with `paru`. They are made by volunteers: only routine changes are done in the window; everything else waits for you.
 - The web is searched for known problems only if a program called `web-search` is there. Otherwise the assistant is told that this part is missing.
 - Tried on one real computer, in containers and in a virtual computer, all with CachyOS. Other relatives of Arch have not been tried.
 - Saved copies of programs can get large. To keep them on another disk, make a link to a folder there: `ln -s /that/folder ~/.local/state/update-all/saved`.
@@ -141,7 +141,7 @@ Rust, GTK 4 and libadwaita. The technical name is `update-all`: that is the prog
 To build it yourself instead of using the download:
 
 ```sh
-sudo pacman -S --needed base-devel git rust gtk4 libadwaita glib2-devel pacman-contrib bubblewrap
+sudo pacman -S --needed base-devel git rust gtk4 libadwaita glib2-devel pacman-contrib bubblewrap curl
 git clone https://github.com/Tariq-Anjum/equinox && cd equinox && ./install.sh
 ```
 

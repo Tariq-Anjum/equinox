@@ -19,6 +19,7 @@ if [ "${1:-}" = --remove ]; then
   echo "Removed. History and saved copies stay in ~/.local/state/update-all."
   exit 0
 fi
+needs="gtk4 libadwaita pacman-contrib fakeroot bubblewrap git curl"
 new=./update-all
 if [ ! -f "$new" ]; then
   cargo build --release --locked
@@ -26,7 +27,7 @@ if [ ! -f "$new" ]; then
 fi
 if ! "$new" --version >/dev/null; then
   echo "It does not start on this computer. On Arch Linux and its relatives, bring the system up to date and install what it needs:" >&2
-  echo "  sudo pacman -Syu --needed gtk4 libadwaita pacman-contrib bubblewrap curl" >&2
+  echo "  sudo pacman -Syu --needed $needs" >&2
   exit 1
 fi
 mkdir -p "$(dirname "$bin")" "$apps" "$icons"
@@ -36,4 +37,7 @@ if ours; then :; elif [ -e "$short" ] || [ -L "$short" ]; then echo "$short belo
 install -m 644 docs/design/update-all.svg "$icons/$id.svg"
 sed "s|@BIN@|$bin|" "$id.desktop" >"$apps/$id.desktop"
 rm -f -- "${old[@]}"
+for helper in checkupdates fakeroot bwrap git curl; do
+  command -v "$helper" >/dev/null || { echo "Something it works with is missing ($helper). To get everything: sudo pacman -Syu --needed $needs"; break; }
+done
 echo "Installed. Open “Equinox” from the app menu, or type: equinox (update-all works too)"
