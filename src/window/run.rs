@@ -554,6 +554,26 @@ impl Ui {
         run.took.set(crate::util::now() - run.started);
         self.enter(Phase::Done);
         self.notify(&run.end_words());
+        if run.result("tool:equinox").is_some_and(|t| t.outcome == Outcome::Done && matches!(t.plan.action, Action::Update | Action::Rollback)) {
+            self.offer_restart();
+        }
+    }
+
+    /// This window goes on as the version it was started from.
+    pub(super) fn offer_restart(&self) {
+        let dialog = adw::AlertDialog::builder().heading("Equinox itself was changed").body("The new version is there as soon as you open Equinox again.").close_response("later").build();
+        dialog.add_responses(&[("later", "Later"), ("now", "Restart now")]);
+        dialog.set_response_appearance("now", adw::ResponseAppearance::Suggested);
+        let window = self.window.clone();
+        dialog.connect_response(Some("now"), move |_, _| {
+            // Only one can run, so the new one waits until this one has ended, for ten seconds at most.
+            let wait = r#"for _ in $(seq 50); do kill -0 "$1" 2>/dev/null || break; sleep 0.2; done; exec "$0""#;
+            let started = crate::util::own_path().and_then(|me| std::process::Command::new("/bin/sh").args(["-c", wait, &me, &std::process::id().to_string()]).spawn().map_err(|e| e.to_string()));
+            if let (Ok(_), Some(w)) = (started, window.upgrade()) {
+                w.close();
+            }
+        });
+        dialog.present(self.window.upgrade().as_ref());
     }
 
     /// The list shows the new state at once. The next check proves it.
@@ -591,8 +611,8 @@ impl Ui {
         }
         // Most desktops read the text as markup.
         let body = glib::markup_escape_text(&hero.sub);
-        let hints = std::collections::HashMap::from([("desktop-entry", "local.update_all".to_variant())]);
-        let note = ("Equinox", 0u32, "local.update_all", hero.title.as_str(), body.as_str(), Vec::<String>::new(), hints, -1i32).to_variant();
+        let hints = std::collections::HashMap::from([("desktop-entry", APP_ID.to_variant())]);
+        let note = ("Equinox", 0u32, APP_ID, hero.title.as_str(), body.as_str(), Vec::<String>::new(), hints, -1i32).to_variant();
         gio::spawn_blocking(move || {
             let bus = gio::bus_get_sync(gio::BusType::Session, gio::Cancellable::NONE)?;
             bus.call_sync(Some("org.freedesktop.Notifications"), "/org/freedesktop/Notifications", "org.freedesktop.Notifications", "Notify", Some(&note), None, gio::DBusCallFlags::NONE, 3000, gio::Cancellable::NONE)

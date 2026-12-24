@@ -452,7 +452,7 @@ fn every_tool_of_the_catalog_is_copied_first(h: &Path) {
         assert_eq!(engine::plan(&item, Action::Update, Some(&target)).is_err_and(|e| e.contains("another file")), !t.asset.is_empty(), "{id}");
         made.iter().for_each(|f| fs::remove_file(f).unwrap());
     }
-    assert_eq!(checked, ["claude", "opencode", "grok", "agy", "omp", "qoder", "hermes", "pi", "herdr", "uv", "orca", "jackett", "betterleaks", "feeder"]);
+    assert_eq!(checked, ["equinox", "claude", "opencode", "grok", "agy", "omp", "qoder", "hermes", "pi", "herdr", "uv", "orca", "jackett", "betterleaks", "feeder"]);
 }
 
 const CATALOG: &str = include_str!("../catalog/tools.toml");

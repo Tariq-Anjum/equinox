@@ -44,10 +44,13 @@ mod work;
 use demo::Demo;
 use helpers::*;
 
+/// Also the name of the menu entry and its icon, see install.sh.
+const APP_ID: &str = "io.github.tariq_anjum.Equinox";
+
 pub fn run() -> i32 {
     // One window: starting the app again, as a click in the bar does, brings the open one to the front. A demo stands apart from it.
     let flags = if std::env::var_os("UPDATE_ALL_DEMO").is_some() { adw::gio::ApplicationFlags::NON_UNIQUE } else { adw::gio::ApplicationFlags::empty() };
-    let app = adw::Application::builder().application_id("local.update_all").flags(flags).build();
+    let app = adw::Application::builder().application_id(APP_ID).flags(flags).build();
     app.connect_activate(|app| match app.windows().first() {
         Some(window) => {
             window.present();

@@ -16,8 +16,8 @@ It finds what is new, reads what the makers wrote about it, tells you what is wo
 and changes only what you approve. For Arch Linux and its relatives, such as CachyOS.
 
 > [!IMPORTANT]
-> This is an early version, made on and for one person's computer. It installs system updates, so have a backup and a way back
-> before you try it. Read [Good to know](#-good-to-know) first.
+> Equinox installs system updates, so have a backup and a way back before you try it.
+> Read [Good to know](#-good-to-know) first.
 
 <p align="center">
   <img src="docs/media/home.webp" width="560" alt="The home page: a ring with the number of updates that are ready, one button, and the list with a short reason for each.">
@@ -51,14 +51,25 @@ and nothing important forgotten. The ring shows it at a glance:
 
 ## 🚀 Get it
 
-You need Arch Linux or a relative of it, with GTK 4.18 and libadwaita 1.8 or newer.
+You need Arch Linux or a relative of it, on a normal 64-bit PC, brought up to date.
+
+**1.** What it needs from the system:
 
 ```sh
-sudo pacman -S --needed base-devel git rust gtk4 libadwaita glib2-devel pacman-contrib bubblewrap
-git clone https://github.com/Tariq-Anjum/equinox
+sudo pacman -Syu --needed gtk4 libadwaita pacman-contrib bubblewrap curl
+```
+
+**2.** Equinox itself, ready-made:
+
+```sh
+curl -fLO https://github.com/Tariq-Anjum/equinox/releases/latest/download/equinox-linux-x86_64.tar.gz
+curl -fL https://github.com/Tariq-Anjum/equinox/releases/latest/download/SHA256SUMS | sha256sum -c
+tar -xzf equinox-linux-x86_64.tar.gz
 cd equinox
 ./install.sh
 ```
+
+The second line has to answer `OK`; if not, stop there.
 
 Then open **Equinox** from your app menu, or type `equinox`. It installs for you only, without administrator rights.
 
@@ -69,6 +80,11 @@ UPDATE_ALL_DEMO=tests/fixtures/demo.json equinox
 ```
 
 To remove it: `./install.sh --remove`
+
+### 🔄 Staying up to date
+
+**Equinox updates itself, like everything else in its list.** When a new version is out, "Equinox" shows up there. It checks the download,
+saves the version you have, puts the new one in its place and offers to restart. In History you can go back.
 
 ## 🤖 The assistant
 
@@ -98,6 +114,7 @@ It answers in a sentence or two: fine, wait, or stop, and where it read that.
 - Community packages are made by volunteers. Only routine changes are done in the window; everything else waits for you.
 - The web is searched for known problems only if a program called `web-search` is there. Otherwise the assistant is told that this part is missing.
 - Tried on one real computer, in containers and in a virtual computer, all with CachyOS. Other relatives of Arch have not been tried.
+- Saved copies of programs can get large. To keep them on another disk, make a link to a folder there: `ln -s /that/folder ~/.local/state/update-all/saved`.
 - With the [Noctalia](https://noctalia.dev) shell a small ring can sit in your bar. Switch it on in the settings.
 
 ## 💬 Questions, ideas or problems?
@@ -106,6 +123,8 @@ It answers in a sentence or two: fine, wait, or stop, and where it read that.
 
 Equinox is made and looked after by one person, so only the owner changes the files here. Pull requests are switched off;
 good ideas from issues are added by the owner, with credit. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Found a security problem? Please report it [privately](SECURITY.md).
 
 ## 📄 Licence
 
@@ -118,6 +137,13 @@ The icons come from [Tabler](https://tabler.io/icons) (MIT, see [their licence](
 <br>
 
 Rust, GTK 4 and libadwaita. The technical name is `update-all`: that is the program, its folders and the second command.
+
+To build it yourself instead of using the download:
+
+```sh
+sudo pacman -S --needed base-devel git rust gtk4 libadwaita glib2-devel pacman-contrib bubblewrap
+git clone https://github.com/Tariq-Anjum/equinox && cd equinox && ./install.sh
+```
 
 ```sh
 cargo test --locked

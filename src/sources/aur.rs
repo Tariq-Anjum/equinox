@@ -58,10 +58,10 @@ pub fn scan(_ctx: &Ctx) -> Result<Vec<Item>> {
         groups.entry(&p.base).or_default().push(name);
     }
     let (packages, newer, past) = (&packages, &newer, &engine::history());
-    let mut items: Vec<Item> = std::thread::scope(|s| {
-        let jobs: Vec<_> = groups.into_iter().map(|(base, names)| s.spawn(move || look_up(base, &names, packages, newer, past))).collect();
-        jobs.into_iter().filter_map(|j| j.join().ok()).collect()
-    });
+    // The store is run by volunteers, so only a few at a time.
+    let groups: Vec<_> = groups.into_iter().collect();
+    let looked_up = crate::assistant::spread(4, &groups, &std::sync::atomic::AtomicBool::new(false), |(base, names)| look_up(base, names, packages, newer, past));
+    let mut items: Vec<Item> = looked_up.into_iter().flatten().collect();
     // After the build files were fetched: whatever was changed in between can only look younger.
     let answer = ask_the_store(&packages.keys().map(String::as_str).collect::<Vec<_>>());
     let mut keepers: BTreeMap<String, Keeper> = fs::read_to_string(keepers_file()).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();

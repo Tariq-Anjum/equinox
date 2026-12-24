@@ -15,6 +15,18 @@
 # files   : what a backup must contain to bring the program back
 # live    : safe to update while it is running
 
+# This app itself. The download is made by scripts/release.sh.
+[[tool]]
+id = "equinox"
+name = "Equinox"
+path = "~/.local/bin/update-all"
+feed = "github:Tariq-Anjum/equinox"
+asset = "equinox-linux-x86_64.tar.gz"
+member = "equinox/update-all"
+files = ["~/.local/bin/update-all"]
+claims = ["~/.local/bin/equinox"]
+live = true
+
 [[tool]]
 id = "claude"
 name = "Claude Code"

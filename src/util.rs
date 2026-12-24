@@ -177,6 +177,12 @@ pub fn now() -> i64 {
     std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs() as i64)
 }
 
+/// Where this program lies. Linux adds " (deleted)" once another version took its place, as after Equinox has updated itself.
+pub fn own_path() -> Result<String> {
+    let path = std::env::current_exe().map_err(|e| e.to_string())?.display().to_string();
+    Ok(path.strip_suffix(" (deleted)").map_or(path.clone(), str::to_owned))
+}
+
 /// `get_json` with a question that does not fit into the address.
 pub fn ask_json(url: &str, question: &Value) -> Result<Value> {
     let answer = run_ok(&["curl", "-fsSL", "--proto", "=https", "--proto-redir", "=https", "--max-redirs", "5", "--max-filesize", "60000000", "--retry", "1", "-A", "update-all", "--json", &question.to_string(), url], 30);

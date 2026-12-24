@@ -137,7 +137,7 @@ pub fn plan(item: &Item, action: Action) -> Result<Plan> {
     let steps = match key(item) {
         "packages" => vec![Step::Admin(Admin::OldPackages)],
         "snapshots" => {
-            let me = std::env::current_exe().map_err(|e| e.to_string())?.display().to_string();
+            let me = own_path()?;
             vec![Step::Terminal { commands: vec![vec![me, "clear-snapshots".into()]] }]
         }
         "claude" => vec![

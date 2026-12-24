@@ -278,7 +278,7 @@ pub fn plan_system(item: &Item, action: Action) -> Result<Plan> {
     let steps = vec![Step::Admin(Admin::Upgrade { list: lines("list").collect(), replaces })];
     let mut p = new_plan(item, action, item.target.as_ref().map(|t| t.version.clone()), steps);
     p.busy.clear();
-    let me = std::env::current_exe().map_err(|e| e.to_string())?.display().to_string();
+    let me = own_path()?;
     // Everything the log gains from here on has to prove itself.
     let start = std::fs::metadata(LOG).map_or(0, |m| m.len());
     p.check = Some(Check { argv: vec![me, "check-system".into(), start.to_string()], ..Check::default() });

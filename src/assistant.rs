@@ -418,7 +418,7 @@ fn gives_orders(text: &str) -> bool {
 }
 
 /// Runs `work` for every entry, at most `at_once` at the same time. Entries not started before `stop` have no result.
-fn spread<T: Sync, R: Send>(at_once: usize, all: &[T], stop: &AtomicBool, work: impl Fn(&T) -> R + Sync) -> Vec<Option<R>> {
+pub(crate) fn spread<T: Sync, R: Send>(at_once: usize, all: &[T], stop: &AtomicBool, work: impl Fn(&T) -> R + Sync) -> Vec<Option<R>> {
     let next = AtomicUsize::new(0);
     let results: Vec<Mutex<Option<R>>> = all.iter().map(|_| Mutex::new(None)).collect();
     std::thread::scope(|s| {

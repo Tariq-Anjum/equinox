@@ -733,7 +733,7 @@ fn version_check(t: &Tool, v: Option<&str>) -> Option<Check> {
         return None;
     }
     if t.version == ["appimage"] {
-        let me = std::env::current_exe().ok()?.display().to_string();
+        let me = own_path().ok()?;
         return Some(Check { argv: vec![me, "appimage-version".into(), expand(&t.path).display().to_string()], contains: v.map(Into::into), exit: 0 });
     }
     let mut argv = vec![expand(&t.path).display().to_string()];

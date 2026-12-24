@@ -37,9 +37,13 @@ pub(crate) fn state_dir() -> PathBuf {
     std::env::var_os("UPDATE_ALL_STATE").map_or_else(|| home().join(".local/state/update-all"), PathBuf::from)
 }
 
-/// Backups and saved packages.
+/// Backups are large. A link called `saved` in the state folder sends them to another disk, while that disk is there.
 pub(crate) fn data_dir() -> PathBuf {
-    state_dir()
+    kept_in(state_dir())
+}
+
+fn kept_in(state: PathBuf) -> PathBuf {
+    fs::canonicalize(state.join("saved")).ok().filter(|d| d.is_dir()).unwrap_or(state)
 }
 
 fn prefs_file() -> PathBuf {
@@ -998,7 +1002,7 @@ fn terminal(t: &Transaction, w: &mut Work) -> Result<Option<()>> {
     if std::io::stdin().is_terminal() && std::io::stdout().is_terminal() {
         run_in_terminal(&t.id, false)?;
     } else {
-        let me = std::env::current_exe().map_err(|e| e.to_string())?.display().to_string();
+        let me = own_path()?;
         w.say("A terminal window opened. Answer its questions there.");
         let windows: [&[&str]; 3] = [&["/usr/bin/kitty", "--title", "Equinox"], &["/usr/bin/ghostty", "--gtk-single-instance=false", "-e"], &["/usr/bin/alacritty", "-e"]];
         let window = windows.iter().find(|w| Path::new(w[0]).exists()).ok_or("No terminal program was found.")?;
@@ -1049,6 +1053,17 @@ pub fn run_in_terminal(id: &str, pause: bool) -> Result<()> {
 mod tests {
     use super::*;
     use std::cell::{Cell, RefCell};
+
+    #[test]
+    fn saved_copies_follow_the_link_while_its_disk_is_there() {
+        let (state, big) = (tempfile::tempdir().unwrap(), tempfile::tempdir().unwrap());
+        let here = state.path().to_path_buf();
+        assert_eq!(kept_in(here.clone()), here);
+        std::os::unix::fs::symlink(big.path(), here.join("saved")).unwrap();
+        assert_eq!(kept_in(here.clone()), fs::canonicalize(big.path()).unwrap());
+        drop(big);
+        assert_eq!(kept_in(here.clone()), here);
+    }
 
     #[test]
     fn what_the_system_result_means_for_the_rest() {

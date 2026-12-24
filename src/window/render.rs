@@ -124,6 +124,16 @@ impl Shot {
         serde_json::from_str(&std::fs::read_to_string(bar::file()).unwrap()).unwrap()
     }
 
+    /// After Equinox has updated itself. "Restart now" is not pressed: it would start the installed one.
+    fn offers_a_restart(self) {
+        self.ui.offer_restart();
+        until("the offer", || self.win.visible_dialog().is_some());
+        self.save("restart");
+        self.press("Later");
+        until("no offer", || self.win.visible_dialog().is_none());
+        self.close();
+    }
+
     fn press_main(&self) {
         find::<gtk::Button>(&self.ui.home.scroll, "hero-button").unwrap().emit_clicked();
     }
@@ -238,7 +248,7 @@ fn the_first_use() {
     until("an answer", || s.ui.talk_state() == (String::new(), 2, false));
     again();
     assert!(!asks() && !s.ui.opinions.borrow().is_empty());
-    s.close();
+    s.offers_a_restart();
 }
 
 #[test]
