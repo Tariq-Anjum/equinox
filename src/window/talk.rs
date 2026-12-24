@@ -328,6 +328,11 @@ impl Ui {
         if self.talk.going.borrow().is_some() {
             return;
         }
+        if self.settings.borrow().allowed.is_none() {
+            // Kept in the field, so that it is not lost without a yes.
+            self.talk.field.buffer().set_text(&question);
+            return self.first_use(Self::send_typed);
+        }
         let before = answered(&self.talk.said.borrow());
         self.talk.said.borrow_mut().push(Bubble::Owner(question.clone()));
         let stop = Arc::new(AtomicBool::new(false));

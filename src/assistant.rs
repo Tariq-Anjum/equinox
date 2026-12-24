@@ -88,6 +88,15 @@ pub fn save_settings(settings: &Settings) -> Result<()> {
     change_prefs(|p| p.assistant = settings.clone()).map(|_| ())
 }
 
+/// Whether an AI tool may be asked. Read from the disk every time, so that no caller can go past the owner's answer.
+pub fn allowed() -> Result<()> {
+    match settings()?.allowed {
+        Some(true) => Ok(()),
+        Some(false) => Err("The assistant is switched off. You can switch it on in Settings.".into()),
+        None => Err("The assistant may not send anything yet. Open Equinox and answer its question first.".into()),
+    }
+}
+
 /// One tiny question. Returns the seconds it took, or the reason in plain words.
 pub fn try_out(choice: &Choice, stop: &AtomicBool) -> Result<f64> {
     let start = Instant::now();
@@ -114,6 +123,10 @@ pub fn opinions(items: &[Item]) -> BTreeMap<String, Opinion> {
 /// Gives an opinion on every update that waits. Good saved ones come at once, the rest is read about and asked. Blocks; call from a worker thread.
 /// `stop` ends it at any time, together with the closed-off programs.
 pub fn look(items: &[Item], settings: &Settings, stop: &AtomicBool, on: &(dyn Fn(Look) + Sync)) -> BTreeMap<String, Opinion> {
+    // Notes are only collected for a question, so without a yes nothing is looked up either.
+    if allowed().is_err() {
+        return opinions(items);
+    }
     let trouble = |id: &str, text: String| on(Look::Trouble { id: id.into(), text });
     let _turn = match wait_for_turn("lock", stop, &|| trouble("", "Another check is running, so this one waits for it.".into())) {
         Ok(file) => file,

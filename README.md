@@ -78,7 +78,8 @@ It answers in a sentence or two: fine, wait, or stop, and where it read that.
 - **It only reads and judges.** It cannot run or change anything. Fixed rules have the last word.
 - **It needs the internet.** The names and versions of waiting updates, their public notes, changed build files of community packages, and what you type to it
   go to the company behind the AI tool you chose. Your projects and files do not.
-- **It starts by itself** after a check if such a tool is signed in. A question before the first time is planned.
+- **It asks you first.** Before anything is sent for the first time, Equinox asks whether the assistant may. It asks once and remembers your answer; a switch in Settings changes it.
+- **After a yes it starts by itself** after every check, if such a tool is signed in.
 - **It can be wrong.** Without an assistant everything is still shown, and you tick what you want.
 
 ## 🤝 Promises

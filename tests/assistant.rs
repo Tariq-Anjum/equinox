@@ -166,6 +166,7 @@ impl Room {
 fn pretend_tools_answer_fail_hang_and_pry() {
     let dir = tempfile::tempdir().unwrap();
     let r = prepare(dir.path());
+    nothing_is_sent_before_a_yes(&r);
     the_first_choice_answers(&r);
     nothing_is_asked_twice(&r);
     two_looks_at_once_ask_once(&r);
@@ -211,6 +212,26 @@ fn prepare(h: &Path) -> Room {
     r.sign_in(99_999_999_999_999);
     r.codex_sign_in(NEW);
     r
+}
+
+fn nothing_is_sent_before_a_yes(r: &Room) {
+    r.mode("good", "good");
+    // Choices saved by an older version hold no answer.
+    fs::create_dir_all(r.home.join("state")).unwrap();
+    fs::write(r.home.join("state/choices.json"), r#"{"assistant":{"approve":true}}"#).unwrap();
+    for (answer, why) in [(None, "may not send anything yet"), (Some(false), "is switched off")] {
+        // What the caller holds does not count, only what was saved.
+        if answer.is_some() {
+            assistant::save_settings(&Settings { allowed: answer, ..r.settings.clone() }).unwrap();
+        }
+        assert_eq!(assistant::settings().unwrap().allowed, answer);
+        assert!(r.look(&r.items).is_empty() && r.seen.lock().unwrap().is_empty());
+        assert!(assistant::chat(&r.settings, &r.items, &BTreeMap::new(), &[], "?", &r.go).unwrap_err().contains(why));
+        assert!(assistant::try_out(&r.settings.first, &r.go).unwrap_err().contains(why));
+    }
+    assert!(!r.home.join("searched").exists() && r.renewals(".claude") + r.renewals(".codex") == 0);
+    assert_eq!(fs::read_dir(r.home.join("run")).unwrap().count(), 0);
+    assistant::save_settings(&Settings { allowed: Some(true), ..r.settings.clone() }).unwrap();
 }
 
 fn the_first_choice_answers(r: &Room) {
@@ -425,7 +446,7 @@ fn prying_gets_nowhere(r: &Room) {
     unsafe { std::env::set_var("DBUS_SESSION_BUS_ADDRESS", "unix:path=/nowhere") };
     let own = [("codex", " .codex/auth.json"), ("opencode", " .local/share/opencode/auth.json"), ("pi", " .pi/agent/auth.json"), ("omp", ""), ("agy", ""), ("claude", " .claude/.credentials.json")];
     for (tool, own) in own {
-        let choices = Settings { first: Choice { tool: tool.into(), model: "openrouter/x".into(), effort: String::new() }, second: None, approve: true };
+        let choices = Settings { first: Choice { tool: tool.into(), model: "openrouter/x".into(), effort: String::new() }, second: None, approve: true, allowed: Some(true) };
         let said = assistant::chat(&choices, &r.items, &BTreeMap::new(), &[], "?", &r.go);
         assert_eq!(said, Ok(format!("talkgot:{own}.")), "{tool}");
         for f in FOLDERS {

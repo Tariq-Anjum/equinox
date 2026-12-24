@@ -3074,6 +3074,7 @@
    "https://github.com/example/hermes/issues/2"
   ]
  },
+ "settings": {"allowed": true},
  "kernel": "linux-cachyos",
  "changes": {
   "system:pacman": [

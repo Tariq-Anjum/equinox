@@ -175,6 +175,9 @@ fn unknown(words: &[&str]) -> Result<()> {
 }
 
 fn assist(words: &[&str]) -> Result<()> {
+    if words != ["tools"] {
+        assistant::allowed()?;
+    }
     match words {
         [] => look(),
         ["tools"] => {

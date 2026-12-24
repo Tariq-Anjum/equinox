@@ -311,6 +311,7 @@ fn last_line(text: &str) -> String {
 
 /// Asks one question in a closed-off place: no commands, no files of the owner, no password. `shaped` asks for `shape()`.
 pub(super) fn ask(choice: &Choice, prompt: &str, shaped: bool, renewals: &Renewals, stop: &AtomicBool) -> Result<Reply> {
+    super::allowed()?;
     let (key, name) = (choice.tool.as_str(), tool_name(&choice.tool));
     let path = program(key).ok_or(format!("{name} is not installed."))?;
     if !is_argument(&choice.model) || !(choice.effort.is_empty() || is_argument(&choice.effort)) {

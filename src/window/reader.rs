@@ -3,6 +3,9 @@ use super::{state::*, *};
 use crate::assistant::{self, Listed, Look};
 use std::collections::HashMap;
 
+/// What an AI tool gets to see, in the question and in Settings.
+pub(super) const SENT: &str = "Sent: names and versions of waiting updates, what is written about them on the internet, changed build files of community packages, and what you type to the assistant. Not sent: your files, projects and passwords.";
+
 pub(super) struct Reader {
     pub stop: Arc<AtomicBool>,
     pub asked: HashSet<String>,
@@ -30,6 +33,7 @@ impl Ui {
     pub(super) fn assistant_line(&self) -> String {
         let asked = self.reader.borrow().as_ref().map(|r| (r.answered.get(), r.asked.len()));
         match asked {
+            _ if self.settings.borrow().allowed != Some(true) => "Switched off".into(),
             Some((n, all)) if self.phase.get() == Phase::Reading => format!("Reading {n} of {all}"),
             Some((0, 1..)) if self.phase.get() != Phase::Checking => "Did not answer".into(),
             _ => self.chosen_line(),
@@ -89,11 +93,43 @@ impl Ui {
         }
     }
 
+    /// Asked once, before anything is sent for the first time. Closed without an answer, it comes again the next time.
+    pub(super) fn first_use(self: &Rc<Self>, then: impl Fn(&Rc<Self>) + 'static) {
+        let names: Vec<String> = self.settings.borrow().choices().map(|c| assistant::tool_name(&c.tool).to_owned()).collect();
+        let dialog = adw::AlertDialog::builder()
+            .heading("May the assistant read about your updates?")
+            .body(format!("It asks {} whether an update is safe. That sends something to the company behind it, through your own account there.\n\n{SENT}\n\nWithout it everything else works, and you tick the updates yourself. You can change your answer in Settings.", names.join(" or else ")))
+            .close_response("later")
+            .build();
+        dialog.add_responses(&[("no", "No, I choose myself"), ("yes", "Yes, it may")]);
+        dialog.set_response_appearance("yes", adw::ResponseAppearance::Suggested);
+        let weak = Rc::downgrade(self);
+        dialog.connect_response(None, move |_, answer| {
+            let Some(ui) = weak.upgrade().filter(|_| answer != "later") else { return };
+            ui.settings.borrow_mut().allowed = Some(answer == "yes");
+            ui.save_settings();
+            ui.draw_side();
+            ui.redraw();
+            if answer == "yes" {
+                then(&ui);
+            }
+        });
+        dialog.present(self.window.upgrade().as_ref());
+    }
+
     pub(super) fn read_about(self: &Rc<Self>) {
         let items = self.scan.borrow().items.clone();
         let asked: HashSet<String> = items.iter().filter(|i| assistant::is_asked(i)).map(|i| i.id.clone()).collect();
         if asked.is_empty() {
             return self.enter(Phase::Rest);
+        }
+        let allowed = self.settings.borrow().allowed;
+        if allowed != Some(true) {
+            self.enter(Phase::Rest);
+            if allowed.is_none() {
+                self.first_use(Self::read_about);
+            }
+            return;
         }
         let reader = Rc::new(Reader { stop: Arc::default(), asked, stage: RefCell::default(), who: self.who(), now: RefCell::new("It starts with the release notes.".into()), answered: Cell::default() });
         self.reader.replace(Some(reader.clone()));

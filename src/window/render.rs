@@ -173,6 +173,7 @@ fn before_the_run() {
         s.save(name);
         s.close();
     };
+    the_first_use();
     let unknown = |i: &serde_json::Value| i["status"].is_object();
     open(
         &|v| {
@@ -198,6 +199,46 @@ fn before_the_run() {
         },
         "unchecked",
     );
+}
+
+/// Asked once, before anything is read. Without an answer it comes again, after one it does not.
+fn the_first_use() {
+    let (_dir, file) = story(|v| v["settings"] = serde_json::json!({}));
+    let s = Shot::open(file, 60.);
+    let asks = || s.win.visible_dialog().is_some();
+    let again = || {
+        until("a finished check", || s.ui.phase.get() == Phase::Rest);
+        s.ui.rescan();
+        until("the next one", || s.ui.phase.get() == Phase::Rest);
+        pump(300);
+    };
+    until("the question", asks);
+    s.save("first-use");
+    s.fits("the first question");
+    assert!(s.ui.reader.borrow().is_none() && s.ui.opinions.borrow().is_empty());
+    s.win.visible_dialog().unwrap().close();
+    until("no question", || !asks());
+    assert_eq!(s.ui.settings.borrow().allowed, None);
+    again();
+    assert!(asks());
+    s.press("No, I choose myself");
+    until("no question", || !asks());
+    s.save("first-use-no");
+    again();
+    assert!(!asks() && s.ui.opinions.borrow().is_empty() && s.ui.selected(None).is_empty());
+    // A question typed before any answer is kept and sent after the yes.
+    s.ui.settings.borrow_mut().allowed = None;
+    s.ui.show(Page::Assistant);
+    pump(300);
+    s.press("Anything risky today?");
+    until("the question", asks);
+    assert_eq!(s.ui.talk_state(), ("Anything risky today?".into(), 0, false));
+    pump(400);
+    s.press("Yes, it may");
+    until("an answer", || s.ui.talk_state() == (String::new(), 2, false));
+    again();
+    assert!(!asks() && !s.ui.opinions.borrow().is_empty());
+    s.close();
 }
 
 #[test]
@@ -814,6 +855,8 @@ fn the_real_assistant() {
     window.present();
     let s = Shot::wait_for(ui);
     s.ui.phase.set(Phase::Rest);
+    s.ui.settings.borrow_mut().allowed = Some(true);
+    s.ui.save_settings();
     s.ui.refresh_lists();
     s.ui.show(Page::Assistant);
     pump(300);

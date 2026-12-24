@@ -306,6 +306,8 @@ pub struct Settings {
     pub second: Option<Choice>,
     /// Updates that are fine by the assistant and by the fixed rules need no tick.
     pub approve: bool,
+    /// The owner's answer to whether an AI tool may be asked at all. `None`: not answered yet, so nothing is sent.
+    pub allowed: Option<bool>,
 }
 
 impl Settings {
@@ -318,7 +320,7 @@ impl Settings {
 impl Default for Settings {
     fn default() -> Self {
         let choice = |tool: &str, model: &str| Choice { tool: tool.into(), model: model.into(), effort: "medium".into() };
-        Settings { first: choice("claude", "opus"), second: Some(choice("codex", "gpt-6.3-astra")), approve: true }
+        Settings { first: choice("claude", "opus"), second: Some(choice("codex", "gpt-6.3-astra")), approve: true, allowed: None }
     }
 }
 

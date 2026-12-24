@@ -222,7 +222,7 @@ impl Ui {
         self.body.append(&keys);
     }
 
-    fn save_settings(&self) {
+    pub(super) fn save_settings(&self) {
         let saved = if self.demo.is_some() { Ok(()) } else { assistant::save_settings(&self.settings.borrow()) };
         if let Err(e) = saved {
             self.error(&e);
@@ -242,6 +242,18 @@ impl Ui {
         clear(all);
         let (first, second) = (self.settings.borrow().first.clone(), self.settings.borrow().second.clone());
         let (group_one, list) = group("Assistant", "", Some(&self.lists_link()));
+        let allowed = gtk::Switch::builder().active(self.settings.borrow().allowed == Some(true)).valign(gtk::Align::Center).build();
+        named(&allowed, "Use the assistant");
+        allowed.set_widget_name("choice-allowed");
+        let weak = Rc::downgrade(self);
+        allowed.connect_active_notify(move |switch| {
+            if let Some(ui) = weak.upgrade() {
+                ui.settings.borrow_mut().allowed = Some(switch.is_active());
+                ui.save_settings();
+                ui.draw_side();
+            }
+        });
+        list.append(&setting("Use the assistant", reader::SENT, &allowed));
         self.choice_rows(&list, 0, Some(&first));
         all.append(&group_one);
         let (group_two, list) = group("If that one does not answer", "", None);
@@ -392,6 +404,9 @@ impl Ui {
 
     /// Also the stop button while a try is going on.
     fn try_out(self: &Rc<Self>, which: Which, choice: Choice) {
+        if self.settings.borrow().allowed.is_none() {
+            return self.first_use(move |ui| ui.try_out(which, choice.clone()));
+        }
         let going = matches!(*self.choosing.tries[which].borrow(), Try::Going(_));
         self.end_try(which);
         if !going {

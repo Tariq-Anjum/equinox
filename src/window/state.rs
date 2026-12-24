@@ -191,6 +191,8 @@ pub(super) struct Facts {
     pub all: usize,
     pub ticked: usize,
     pub approve: bool,
+    /// The assistant may be asked.
+    pub allowed: bool,
     pub who: String,
     /// Clock time of the check.
     pub at: String,
@@ -232,6 +234,7 @@ pub(super) fn at_rest(f: &Facts) -> Hero {
     if f.ready > 0 {
         sub.push(match f {
             Facts { approve: false, .. } => "Ticking by itself is switched off, so you choose.".into(),
+            Facts { allowed: false, fine: 0, .. } => "The assistant is switched off, so nothing is ticked for you. Tick what you want.".into(),
             Facts { fine: 0, .. } => "The assistant did not answer, so nothing is ticked for you. Tick what you want.".into(),
             Facts { ready: 1, .. } => format!("{} looked at it and found nothing worrying.", f.who),
             Facts { fine, ready, .. } if fine == ready => format!("{} looked at all of them and found nothing worrying.", f.who),
@@ -664,7 +667,7 @@ mod tests {
 
     #[test]
     fn the_big_words_stay_true() {
-        let f = Facts { ready: 12, fine: 12, decide: 3, wait: 3, all: 90, ticked: 12, approve: true, who: "Claude".into(), ..Default::default() };
+        let f = Facts { ready: 12, fine: 12, decide: 3, wait: 3, all: 90, ticked: 12, approve: true, allowed: true, who: "Claude".into(), ..Default::default() };
         let h = at_rest(&f);
         assert_eq!((h.title.as_str(), h.number), ("12 updates are ready.", Some((12, "ready".into()))));
         assert_eq!(h.sub, "Claude looked at all of them and found nothing worrying. 3 more need a word from you.");
@@ -674,6 +677,7 @@ mod tests {
             let h = at_rest(&f);
             assert!(!h.sub.contains("worrying") && h.press == Some((Press::Start, "Tick what you want to update".into(), false)), "{h:?}");
         }
+        assert!(at_rest(&Facts { fine: 0, allowed: false, ..f }).sub.contains("switched off"));
         // Fresh versions and failed checks are not "up to date".
         let none = Facts { all: 90, ..Default::default() };
         assert_eq!(at_rest(&none).title, "Everything is up to date.");

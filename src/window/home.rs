@@ -188,6 +188,7 @@ impl Ui {
             all: scan.items.iter().filter(|i| i.stage != Stage::Space).count(),
             ticked: self.selected(None).len(),
             approve: self.settings.borrow().approve,
+            allowed: self.settings.borrow().allowed == Some(true),
             who,
             at: glib::DateTime::from_unix_local(scan.finished).and_then(|d| d.format("%H:%M")).map(|d| d.to_string()).unwrap_or_default(),
         }
